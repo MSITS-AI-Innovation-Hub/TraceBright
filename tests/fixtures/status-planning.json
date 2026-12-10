@@ -1,0 +1,14 @@
+{
+  "run_id": "sample-new-procedure",
+  "request": "Draft a procedure for routine vocational rehabilitation case reviews",
+  "state": "planning",
+  "model": "us.anthropic.claude-opus-4-6-v1",
+  "procedure_kind": "new",
+  "researchers": [],
+  "notices": [],
+  "error": null,
+  "citations_checked": 0,
+  "citations_verified": 0,
+  "started": "2026-11-26T14:02:10+00:00",
+  "updated": "2026-11-26T14:02:24+00:00"
+}

@@ -1,0 +1,18 @@
+SAMPLE POLICY (SYNTHETIC): Case File Retention for Program Reviews
+
+This document is made up for trying TraceBright. It is not a policy of any agency.
+
+1. Purpose
+This policy sets how long the review team keeps the working papers of a program review, and who may see them.
+
+2. What is kept
+For each review the team keeps the list of sampled case files, the completed review checklist for each file, the summary of results, and any written response from the program.
+
+3. How long
+Working papers are kept for five years after the final report is issued, or longer if an audit or appeal about the review is still open.
+
+4. Who may see them
+Only the review team, the director of the review unit and the auditors of a later review may open the working papers. Requests from anyone else go to the director in writing.
+
+5. Disposal
+At the end of the retention period the director approves the disposal in writing, and the papers are destroyed so that no personal information can be read.

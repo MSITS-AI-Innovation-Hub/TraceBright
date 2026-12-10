@@ -1,0 +1,27 @@
+[project]
+name = "tracebright"
+version = "0.1.0"
+description = "Drafts audit procedures with citations checked against stored source text"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "boto3>=1.40",
+    "python-docx>=1.1",
+    "pypdf>=4",
+]
+
+[project.optional-dependencies]
+# anthropic: the client for models outside AWS, reached through OpenRouter (agents/openrouter.py)
+agents = ["strands-agents>=1.67", "strands-agents-tools>=0.9", "bedrock-agentcore>=1.28", "anthropic>=2"]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+# TraceBright runs from this folder (pytest and the scripts put it on the import path), so installing it
+# brings in the dependencies only. Without this line setuptools refuses the folder's many top-level packages.
+packages = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["live: calls AWS or the internet; run with `pytest -m live`"]
+addopts = "-m 'not live'"

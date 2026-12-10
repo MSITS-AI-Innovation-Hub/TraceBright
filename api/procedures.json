@@ -1,0 +1,31 @@
+{
+ "divisions": [
+  {
+   "name": "Sample: case reviews",
+   "procedures": [
+    {"procedure_id": "sample-routine-case-review", "name": "Routine case review (sample)", "described_in": "division draft",
+     "request": "Draft a procedure for routine reviews of vocational rehabilitation case files"},
+    {"procedure_id": "sample-closed-case-calls", "name": "Calls to people whose cases have closed (sample)", "described_in": "division draft",
+     "request": "Draft a procedure for satisfaction calls to people whose vocational rehabilitation cases have closed"}
+   ]
+  },
+  {
+   "name": "Sample: financial reviews",
+   "procedures": [
+    {"procedure_id": "sample-vendor-payments", "name": "Vendor payment review (sample)", "described_in": "division draft",
+     "request": "Draft a procedure for reviewing payments to vendors"},
+    {"procedure_id": "sample-grant-spending", "name": "Grant spending review (sample)", "described_in": "division draft",
+     "request": "Draft a procedure for reviewing how federal grant funds were spent"}
+   ]
+  },
+  {
+   "name": "Sample: office-wide",
+   "procedures": [
+    {"procedure_id": "sample-risk-assessment", "name": "Annual risk assessment (sample)", "described_in": "director's outline",
+     "request": "Draft a procedure for the annual internal audit risk assessment"},
+    {"procedure_id": "sample-follow-up-reviews", "name": "Follow-up on audit findings (sample)", "described_in": "director's outline",
+     "request": "Draft a procedure for following up on corrective action after an audit"}
+   ]
+  }
+ ]
+}

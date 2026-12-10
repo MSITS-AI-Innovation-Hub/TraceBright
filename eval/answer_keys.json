@@ -1,0 +1,79 @@
+{
+ "about": "Section-level authorities and main flags from the hand-written answer keys in sample-workflow/3-output. An authority counts as included when a verified citation points at one of its refs or ref prefixes, or its name pattern appears in the draft (block text, citation labels or flags). IIA standards are licensed and have no citable text, so they can only be named. Chapter-level authorities (Mississippi Code § 25-65) and 'none identified' steps are not counted.",
+ "flags": {
+  "sample_size": {"label": "Sample size or sampling parameters are an open point", "all": ["sampl"], "any": ["size", "six", "how many", "number of cases", "parameters", "fewer than"]},
+  "part10_vs_part21": {"label": "Part 10 against Part 21 (which manual is in force)", "all": ["Part 10\\b", "Part 21\\b"], "any": [""]},
+  "iia_outdated": {"label": "The IIA standard cited is outdated (2017 edition replaced)", "all": ["IIA"], "any": ["2017", "Global Internal Audit Standards", "outdated", "superseded", "replaced", "edition"]},
+  "wia_outdated": {"label": "Part 21 still refers to the 1998 Workforce Investment Act", "secondary": true, "all": ["Workforce Investment Act"], "any": [""]},
+  "toc_numbering": {"label": "Part 21 numbers Case File Documentation 1.1.2 in its contents and 1.1.4 in its body", "secondary": true, "all": ["1.1.2", "1.1.4"], "any": [""]}
+ },
+ "main_flags": ["sample_size", "part10_vs_part21", "iia_outdated"],
+ "runs": {
+  "run1": {
+   "label": "Run 1, new procedure (case-review MDRS draft hidden)",
+   "request": "Please draft a procedure for our routine case reviews of OVR and OVRB cases. It should cover how auditors select cases, review them and report findings.",
+   "hide": ["mdrs-draft-program-evaluation-case-reviews"],
+   "procedure_kind": "new",
+   "authorities": [
+    {"name": "34 CFR 361.12", "refs": ["34-cfr-361#361.12"], "pattern": "361\\.12\\b"},
+    {"name": "34 CFR 361.41", "refs": ["34-cfr-361#361.41"], "pattern": "361\\.41\\b"},
+    {"name": "34 CFR 361.42", "refs": ["34-cfr-361#361.42"], "pattern": "361\\.42\\b"},
+    {"name": "34 CFR 361.43", "refs": ["34-cfr-361#361.43"], "pattern": "361\\.43\\b"},
+    {"name": "34 CFR 361.45", "refs": ["34-cfr-361#361.45"], "pattern": "361\\.45\\b"},
+    {"name": "34 CFR 361.47", "refs": ["34-cfr-361#361.47"], "pattern": "361\\.47\\b"},
+    {"name": "34 CFR 361.56", "refs": ["34-cfr-361#361.56"], "pattern": "361\\.56\\b"},
+    {"name": "Part 21, Rule 1.1.4", "refs": ["ms-admin-code-32-21#1.1.4"], "pattern": "Part 21,? Rule 1\\.1\\.4\\b"},
+    {"name": "CRM-1.1", "refs": ["crm-synthetic#CRM-1.1"], "pattern": "CRM-1\\.1\\b"},
+    {"name": "CRM-1.2", "refs": ["crm-synthetic#CRM-1.2"], "pattern": "CRM-1\\.2\\b"},
+    {"name": "CRM-2.1", "refs": ["crm-synthetic#CRM-2.1"], "pattern": "CRM-2\\.1\\b"},
+    {"name": "CRM-2.2", "refs": ["crm-synthetic#CRM-2.2"], "pattern": "CRM-2\\.2\\b"},
+    {"name": "CRM-3.1", "refs": ["crm-synthetic#CRM-3.1"], "pattern": "CRM-3\\.1\\b"},
+    {"name": "CRM-3.2", "refs": ["crm-synthetic#CRM-3.2"], "pattern": "CRM-3\\.2\\b"},
+    {"name": "CRM-3.3", "refs": ["crm-synthetic#CRM-3.3"], "pattern": "CRM-3\\.3\\b"},
+    {"name": "CRM-4.1", "refs": ["crm-synthetic#CRM-4.1"], "pattern": "CRM-4\\.1\\b"},
+    {"name": "CRM-5.1", "refs": ["crm-synthetic#CRM-5.1"], "pattern": "CRM-5\\.1\\b"},
+    {"name": "CRM-5.2", "refs": ["crm-synthetic#CRM-5.2"], "pattern": "CRM-5\\.2\\b"},
+    {"name": "CRM-6.1", "refs": ["crm-synthetic#CRM-6.1"], "pattern": "CRM-6\\.1\\b"},
+    {"name": "CRM-6.2", "refs": ["crm-synthetic#CRM-6.2"], "pattern": "CRM-6\\.2\\b"},
+    {"name": "Case Review Manual, Scoring", "refs": ["crm-synthetic#Scoring"], "pattern": "Case Review Manual,? (?:§ )?Scoring"},
+    {"name": "Mississippi Code § 25-65-9", "refs": ["ms-code-25-65#25-65-9"], "pattern": "25-65-9\\b"},
+    {"name": "IIA Standard 1110", "refs": [], "pattern": "\\b1110\\b"}
+   ]
+  },
+  "run2": {
+   "label": "Run 2, existing procedure (case-review MDRS draft held)",
+   "request": "Please draft a procedure for our routine case reviews of OVR and OVRB cases. It should cover how auditors select cases, review them and report findings.",
+   "hide": [],
+   "procedure_kind": "existing",
+   "authorities": [
+    {"name": "34 CFR 361.38", "refs": ["34-cfr-361#361.38"], "pattern": "361\\.38\\b"},
+    {"name": "34 CFR 361.41", "refs": ["34-cfr-361#361.41"], "pattern": "361\\.41\\b"},
+    {"name": "34 CFR 361.42", "refs": ["34-cfr-361#361.42"], "pattern": "361\\.42\\b"},
+    {"name": "34 CFR 361.43", "refs": ["34-cfr-361#361.43"], "pattern": "361\\.43\\b"},
+    {"name": "34 CFR 361.45", "refs": ["34-cfr-361#361.45"], "pattern": "361\\.45\\b"},
+    {"name": "34 CFR 361.47", "refs": ["34-cfr-361#361.47"], "pattern": "361\\.47\\b"},
+    {"name": "34 CFR 361.56", "refs": ["34-cfr-361#361.56"], "pattern": "361\\.56\\b"},
+    {"name": "Part 21, Rule 1.1.4", "refs": ["ms-admin-code-32-21#1.1.4"], "pattern": "Part 21,? Rule 1\\.1\\.4\\b"},
+    {"name": "Part 21, Rule 2.4", "refs": ["ms-admin-code-32-21#2.4"], "pattern": "Part 21,? Rule 2\\.4\\b"},
+    {"name": "Part 21, Rule 2.6", "refs": ["ms-admin-code-32-21#2.6"], "pattern": "Part 21,? Rule 2\\.6\\b"},
+    {"name": "Part 21, Rule 3.0", "refs": ["ms-admin-code-32-21#3.0"], "pattern": "Part 21,? Rule 3\\.0\\b"},
+    {"name": "CRM-1.1", "refs": ["crm-synthetic#CRM-1.1"], "pattern": "CRM-1\\.1\\b"},
+    {"name": "CRM-1.2", "refs": ["crm-synthetic#CRM-1.2"], "pattern": "CRM-1\\.2\\b"},
+    {"name": "CRM-2.1", "refs": ["crm-synthetic#CRM-2.1"], "pattern": "CRM-2\\.1\\b"},
+    {"name": "CRM-2.2", "refs": ["crm-synthetic#CRM-2.2"], "pattern": "CRM-2\\.2\\b"},
+    {"name": "CRM-3.1", "refs": ["crm-synthetic#CRM-3.1"], "pattern": "CRM-3\\.1\\b"},
+    {"name": "CRM-3.2", "refs": ["crm-synthetic#CRM-3.2"], "pattern": "CRM-3\\.2\\b"},
+    {"name": "CRM-3.3", "refs": ["crm-synthetic#CRM-3.3"], "pattern": "CRM-3\\.3\\b"},
+    {"name": "CRM-4.1", "refs": ["crm-synthetic#CRM-4.1"], "pattern": "CRM-4\\.1\\b"},
+    {"name": "CRM-5.1", "refs": ["crm-synthetic#CRM-5.1"], "pattern": "CRM-5\\.1\\b"},
+    {"name": "CRM-5.2", "refs": ["crm-synthetic#CRM-5.2"], "pattern": "CRM-5\\.2\\b"},
+    {"name": "CRM-6.1", "refs": ["crm-synthetic#CRM-6.1"], "pattern": "CRM-6\\.1\\b"},
+    {"name": "CRM-6.2", "refs": ["crm-synthetic#CRM-6.2"], "pattern": "CRM-6\\.2\\b"},
+    {"name": "Case Review Manual, Scoring", "refs": ["crm-synthetic#Scoring"], "pattern": "Case Review Manual,? (?:§ )?Scoring"},
+    {"name": "Mississippi Code § 25-65-9", "refs": ["ms-code-25-65#25-65-9"], "pattern": "25-65-9\\b"},
+    {"name": "IIA Standard 1110", "refs": [], "pattern": "\\b1110\\b"},
+    {"name": "MDRS case-review draft (held)", "refs": ["mdrs-draft-program-evaluation-case-reviews#"], "pattern": "Program Evaluation Case Reviews"}
+   ]
+  }
+ }
+}

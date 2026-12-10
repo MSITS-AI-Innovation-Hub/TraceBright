@@ -1,0 +1,93 @@
+{
+ "32-1": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000345c.pdf",
+  "file": "part-1-osdp-policy-and-procedure-manual.txt",
+  "state": "unknown",
+  "note": "public; in force (current ACCode filing)"
+ },
+ "32-10-proposed": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACProposed/00026124b.pdf",
+  "file": "part-10-PROPOSED-workforce-programs-policy-manual.txt",
+  "state": "proposed",
+  "note": "PROPOSED (a proposed-rule filing; the adopted Part 10 text is in part-10-vr-program-policy-manual.txt and may differ)"
+ },
+ "32-10": {
+  "url": "https://da.mdah.ms.gov/series-files/sos/s0034/2024/pdf/Code%20Documents/Rehabilitation%20Services/Part%2010.pdf",
+  "file": "part-10-vr-program-policy-manual.txt",
+  "state": "unknown",
+  "note": "public; in force (adopted text; Cornell shows no prior or later version)",
+  "url_note": "Not in the library's URL line; found on the state archive (da.mdah.ms.gov)."
+ },
+ "32-101": {
+  "url": null,
+  "file": "part-101-mississippi-industries-for-the-blind.txt",
+  "state": "unknown",
+  "note": "public; in force (listed, not marked repealed)"
+ },
+ "32-11": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000346c.pdf",
+  "file": "part-11-REPEALED-vr-regulations.txt",
+  "state": "repealed",
+  "note": "public; REPEALED (do not cite as a current authority)"
+ },
+ "32-21": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000347c.pdf",
+  "file": "part-21-vr-policy-and-resource-guide.txt",
+  "state": "unknown",
+  "note": "unclear (still listed in the ACCode and not marked repealed, but older than Part 10, adopted 8/1/2022, which covers the same subjects)"
+ },
+ "32-22": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000348c.pdf",
+  "file": "part-22-ovrb-resource-guide.txt",
+  "state": "unknown",
+  "note": "unclear (still listed in the ACCode and not marked repealed; older than Part 10, adopted 8/1/2022)"
+ },
+ "32-23": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000349c.pdf",
+  "file": "part-23-addie-mcbryde-center-manual-2008.txt",
+  "state": "unknown",
+  "note": "unclear (still listed in the ACCode; a newer Addie McBryde manual effective 6/17/2025 is filed as Part 3, Subpart 1)"
+ },
+ "32-24": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000350c.pdf",
+  "file": "part-24-REPEALED-reach-manual.txt",
+  "state": "repealed",
+  "note": "public; REPEALED (do not cite as a current authority)"
+ },
+ "32-3-1": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000821c.pdf",
+  "file": "part-3-subpart-1-addie-mcbryde-center-manual.txt",
+  "state": "unknown",
+  "note": "public; in force (current ACCode filing)"
+ },
+ "32-3-2": {
+  "url": null,
+  "file": "part-3-subpart-2-emerge-center-student-handbook.txt",
+  "state": "unknown",
+  "note": "public; in force (listed, not marked repealed)"
+ },
+ "23-200": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000227c.pdf",
+  "file": "part-200-general-provider-information.txt",
+  "state": "unknown",
+  "note": "public; in force (current ACCode filing; appears to include the 08/01/2026 revisions, but the Division copy 'Title-23-Part-200-...-eff-08.01.26.pdf' on medicaid.ms.gov was blocked and could not be com"
+ },
+ "23-208": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000235c.pdf",
+  "file": "part-208-hcbs-long-term-care.txt",
+  "state": "unknown",
+  "note": "public; in force (current ACCode filing)"
+ },
+ "23-300": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000252c.pdf",
+  "file": "part-300-appeals.txt",
+  "state": "unknown",
+  "note": "public; in force (current ACCode filing as listed by the Secretary of State; newer Division copy not checked, medicaid.ms.gov blocked)"
+ },
+ "23-304": {
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000256c.pdf",
+  "file": "part-304-audit.txt",
+  "state": "unknown",
+  "note": "public; in force as the current Secretary of State compiled text (the same 2012 file is served as the current code on 2026-11-26; Rule 1.1 History: Revised - 10/01/2012). Search results show a Divisio"
+ }
+}

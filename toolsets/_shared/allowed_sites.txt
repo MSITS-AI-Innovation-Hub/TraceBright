@@ -1,0 +1,4 @@
+# Exact hosts that may be opened even though they do not end in .gov.
+# Every host that ends in .gov is allowed without being listed here.
+# One host per line. Lines starting with # are notes.
+billstatus.ls.state.ms.us

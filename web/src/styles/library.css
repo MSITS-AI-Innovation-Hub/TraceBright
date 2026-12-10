@@ -1,0 +1,854 @@
+/* The Library: on the warm page like Drafts and Methodology. The figures in one ruled band, a search that stays in
+   view, the sources by origin in aligned rows (name, standing tag, sections, retrieved, a quiet link, one button), a
+   source opened over the right of the list with its sections and the one chosen, and the limits at the foot. A status
+   is a filled tag; an action is a bordered button. */
+.app.page-library .page-wrap {
+  padding: 0;
+}
+.library {
+  max-width: 1168px;
+  margin: 0 auto;
+  padding: 48px 32px 112px;
+}
+.library h1 {
+  font: 650 26px / 1.2 var(--sans);
+  letter-spacing: -0.02em;
+}
+.library .num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- the figures ---------- */
+/* What the library holds is the strength, so it is large; how it divides is two quiet lines beside it. */
+.lb-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 131px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ink);
+}
+.lb-hero {
+  display: flex;
+  gap: 36px;
+  margin: 0;
+}
+.lb-fc {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.lb-fc dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.lb-fc dt {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+.lb-hero .lb-fc dd {
+  font: 650 40px / 1 var(--sans);
+  letter-spacing: -0.02em;
+}
+.lb-hero .lb-fc dt {
+  order: 2;
+  color: var(--ink-2);
+  font: 13px / 1.3 var(--sans);
+}
+.lb-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.lb-line {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+.lb-fg-h {
+  flex: none;
+  width: 78px;
+  margin: 0;
+  color: var(--ink-3);
+  font: 600 11.5px / 1.3 var(--sans);
+}
+.lb-fg-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 18px;
+  margin: 0;
+}
+.lb-sub .lb-fc {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 5px;
+}
+.lb-sub .lb-fc dt {
+  color: var(--ink-2);
+  font: 12.5px / 1.3 var(--sans);
+}
+.lb-sub .lb-fc dd {
+  color: var(--ink);
+  font: 650 12.5px / 1.3 var(--sans);
+}
+.lb-fc dt .icon {
+  width: 12px;
+  height: 12px;
+  color: var(--ink-2);
+  align-self: center;
+}
+.lb-facts.is-placeholder {
+  flex-direction: row;
+  gap: 44px;
+}
+.lb-facts.is-placeholder .skel {
+  width: 180px;
+  height: 36px;
+  margin: 6px 0 0;
+}
+.lb-skel-row {
+  height: 16px;
+  margin: 26px 0;
+}
+
+/* ---------- the search and the filters: kept in view while the list scrolls ---------- */
+.lb-tools {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 64px;
+  margin-top: 26px;
+  background: var(--page);
+}
+.lb-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 1 340px;
+  min-width: 160px;
+  height: 32px;
+  padding: 0 10px;
+  margin-right: 4px;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  background: var(--paper);
+}
+.lb-search:focus-within {
+  border-color: var(--ink-2);
+  box-shadow: var(--focus-ring);
+}
+.lb-search .icon {
+  width: 14px;
+  height: 14px;
+  color: var(--ink-3);
+}
+.lb-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  font-size: 13.5px;
+  outline: none;
+}
+.lb-search input::placeholder {
+  color: var(--ink-3);
+}
+.lb-filter {
+  height: 32px;
+  gap: 6px;
+  padding: 0 10px 0 11px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.lb-filter-k {
+  color: var(--ink-3);
+}
+.lb-filter-v {
+  color: var(--ink);
+  font-weight: 600;
+}
+.lb-filter .dd-chev {
+  width: 11px;
+  height: 11px;
+  color: var(--ink-3);
+  transform: rotate(90deg);
+}
+.lb-filter.is-set {
+  border-color: var(--ink-2);
+}
+.lb-tools .dd {
+  min-width: 232px;
+}
+.lb-dd-i {
+  grid-template-columns: 18px minmax(0, 1fr) auto;
+  align-items: center;
+  padding: 7px 10px;
+}
+.lb-dd-i .dd-tick {
+  margin-top: 0;
+}
+.lb-dd-n {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+.lb-dd-n .icon {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  color: var(--ink-2);
+}
+.lb-dd-c {
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+.lb-dd-i.is-none .lb-dd-n {
+  color: var(--ink-3);
+}
+.lb-count {
+  margin-left: auto;
+  min-width: 10ch;
+  text-align: right;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.lb-clear {
+  height: 28px;
+  font-size: 13px;
+}
+.lb-clear[hidden] {
+  display: inline-flex;
+  visibility: hidden;
+}
+
+/* ---------- the sources: one grid of columns, a group for each origin ---------- */
+.lb-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.lb-c-st {
+  width: 184px;
+}
+.lb-c-n {
+  width: 78px;
+}
+.lb-c-when {
+  width: 118px;
+}
+.lb-c-link {
+  width: 122px;
+}
+.lb-c-act {
+  width: 70px;
+}
+.lb-table thead th {
+  position: sticky;
+  top: 64px;
+  z-index: 5;
+  padding: 0 14px 8px 0;
+  background: var(--page);
+  box-shadow: inset 0 -1px 0 var(--page-line);
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.lb-table thead th:first-child {
+  padding-left: 10px;
+}
+.lb-table th.lb-n,
+.lb-table td.lb-n {
+  text-align: right;
+  padding-right: 22px;
+}
+.lb-group {
+  isolation: isolate;
+}
+.lb-gh th {
+  padding: 22px 0 4px;
+  text-align: left;
+}
+.lb-group:first-of-type .lb-gh th {
+  padding-top: 12px;
+}
+.lb-gh button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 8px 3px 2px;
+  margin-left: -2px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  font: 600 12.5px / 1.4 var(--sans);
+  color: var(--ink-2);
+}
+.lb-gh button:hover {
+  background: var(--page-soft);
+  color: var(--ink);
+}
+.lb-gh .icon {
+  width: 11px;
+  height: 11px;
+  color: var(--ink-3);
+  transition: transform 0.16s var(--ease);
+}
+.lb-gh button[aria-expanded="true"] .icon {
+  transform: rotate(90deg);
+}
+.lb-gh-n {
+  margin-left: 2px;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+.lb-row {
+  cursor: pointer;
+}
+.lb-row td {
+  position: relative;
+  height: 52px;
+  padding: 7px 14px 7px 0;
+  border-bottom: 1px solid var(--page-line);
+  vertical-align: middle;
+}
+.lb-row:hover td,
+.lb-row.is-open td {
+  background: var(--page-soft);
+}
+.lb-row.is-open td:first-child {
+  box-shadow: inset 2px 0 0 var(--ink);
+}
+.lb-src {
+  overflow: hidden;
+}
+.lb-row td.lb-src {
+  padding-left: 10px;
+}
+.lb-name,
+.lb-rest {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lb-name {
+  font-size: 14.5px;
+  font-weight: 550;
+  color: var(--ink);
+}
+.lb-rest {
+  margin-top: 1px;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+/* The full title for a keyboard: shown while the row's link or button has the focus, over the rows below. */
+.lb-tip {
+  display: none;
+  position: absolute;
+  z-index: 4;
+  top: 3px;
+  left: 2px;
+  right: -8px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: var(--paper);
+  box-shadow: var(--shadow-pop);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink);
+  white-space: normal;
+  pointer-events: none;
+}
+.lb-row:has(:focus-visible) .lb-tip {
+  display: block;
+}
+.lb-row:has(:focus-visible) .lb-src {
+  overflow: visible;
+}
+.lb-row :focus-visible {
+  scroll-margin-bottom: 72px;
+}
+.lb-when {
+  font-size: 13px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.lb-n {
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.lb-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.lb-link .icon {
+  width: 11px;
+  height: 11px;
+  color: var(--ink-3);
+}
+.lb-row td.lb-act {
+  padding-right: 0;
+  text-align: right;
+}
+.lb-act .btn {
+  min-width: 64px;
+  height: 28px;
+  padding: 0 11px;
+  font-size: 13px;
+}
+.lb-empty {
+  padding: 28px 0;
+  border-top: 1px solid var(--page-line);
+  font-size: 13.5px;
+  color: var(--ink-3);
+}
+
+/* ---------- a source, open over the right of the list ---------- */
+/* The source's column keeps to the right edge; a section chosen opens to its left, so the sections never move. */
+.lb-panel {
+  position: fixed;
+  top: var(--lb-top, 0px);
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: flex;
+  max-width: calc(100vw - 16px);
+  background: var(--paper);
+  box-shadow: -1px 0 0 var(--page-line), -24px 0 48px -32px rgba(21, 33, 59, 0.45);
+  animation: lb-in 0.18s var(--ease);
+}
+@keyframes lb-in {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+}
+.lb-col {
+  position: relative;
+  width: min(480px, calc(100vw - 32px));
+  flex: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.lb-ph {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 20px 8px 28px;
+  background: var(--paper);
+}
+.lb-ph h2 {
+  flex: 1;
+  min-width: 0;
+  padding-top: 3px;
+  font: 650 17px / 1.3 var(--sans);
+  outline: none;
+}
+.lb-pb {
+  padding: 0 28px 32px;
+}
+/* the words of the section chosen */
+/* as wide as reads well, leaving a strip of the list in view beside the menu */
+.lb-read {
+  display: flex;
+  flex-direction: column;
+  width: min(560px, calc(100vw - 480px - var(--side-now, 0px) - 96px));
+  min-width: 0;
+  border-right: 1px solid var(--page-line);
+  background: var(--paper);
+  animation: lb-read-in 0.16s var(--ease);
+}
+@keyframes lb-read-in {
+  from {
+    opacity: 0;
+  }
+}
+.lb-read-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 20px 6px 32px;
+}
+.lb-read-top h3 {
+  flex: 1;
+  min-width: 0;
+  padding-top: 4px;
+  font: 600 13px / 1.4 var(--sans);
+  color: var(--ink-2);
+}
+.lb-read-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 32px 40px;
+}
+.lb-read-h2 {
+  margin: 0 0 6px;
+  font: 600 20px / 1.3 var(--serif);
+  color: var(--ink);
+}
+.lb-read-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 0;
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--page-line);
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+.lb-read-text {
+  font: 400 15px / 1.66 var(--serif);
+  color: var(--ink);
+  outline: none;
+}
+.lb-read-text:focus-visible {
+  box-shadow: 0 0 0 2px var(--focus);
+  border-radius: 4px;
+}
+.lb-read-text p {
+  margin: 0 0 0.8em;
+}
+.lb-read-none {
+  font-size: 13.5px;
+  color: var(--ink-3);
+}
+.lb-read-loading .skel {
+  height: 13px;
+  margin: 12px 0;
+}
+.lb-ptitle {
+  margin: 0 0 18px;
+  font: 15px / 1.55 var(--serif);
+  color: var(--ink-2);
+}
+.lb-pfacts {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  margin: 0;
+  border-top: 1px solid var(--page-line);
+}
+.lb-pfacts dt,
+.lb-pfacts dd {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--page-line);
+  font-size: 13.5px;
+}
+.lb-pfacts dt {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+  padding-top: 11px;
+}
+.lb-pfacts dd {
+  color: var(--ink);
+}
+.lb-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+.lb-plink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.lb-plink .icon {
+  width: 11px;
+  height: 11px;
+  color: var(--ink-3);
+}
+.lb-psecs {
+  margin-top: 24px;
+}
+.lb-psecs h3 {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.lb-psecs h3 .num {
+  font-weight: 500;
+}
+.lb-sec-search {
+  display: flex;
+  width: 100%;
+  margin: 0 0 6px;
+}
+.lb-secs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--page-line);
+}
+.lb-secs li {
+  border-bottom: 1px solid var(--page-line);
+}
+.lb-sec {
+  display: grid;
+  grid-template-columns: minmax(52px, max-content) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+  padding: 7px 8px 7px 10px;
+  margin: 0 -10px;
+  border-radius: var(--r-sm);
+  color: var(--ink);
+  text-decoration: none;
+}
+.lb-sec:hover {
+  background: var(--page-soft);
+}
+.lb-sec[aria-current="true"] {
+  background: var(--page-soft);
+  box-shadow: inset 2px 0 0 var(--ink);
+}
+.lb-sec-n {
+  max-width: 13em;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.lb-sec-h {
+  font: 14px / 1.45 var(--serif);
+  color: var(--ink);
+}
+.lb-sec-loading .skel {
+  height: 14px;
+  margin: 14px 0;
+}
+.lb-more {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+/* ---------- the limits ---------- */
+.lb-limits {
+  margin-top: 72px;
+  padding-top: 18px;
+  border-top: 1px solid var(--page-line);
+}
+.lb-limits h2 {
+  font: 650 20px / 1.25 var(--sans);
+  letter-spacing: -0.012em;
+}
+.lb-limits h3 {
+  margin: 26px 0 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.lb-lines {
+  margin: 0;
+}
+.lb-lines > div {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 24px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--page-line);
+  font-size: 13.5px;
+}
+.lb-lines dt {
+  font-weight: 600;
+  color: var(--ink);
+}
+.lb-lines dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+.lb-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ---------- narrower: 150% zoom and tablets. A column given up keeps its place in the grid at no width. ---------- */
+@container shell (max-width: 1000px) {
+  .lb-c-link {
+    width: 0;
+  }
+  .lb-table .lb-link,
+  .lb-table thead th:nth-child(5) {
+    padding: 0;
+  }
+  .lb-link > a,
+  .lb-link > .lb-added {
+    display: none;
+  }
+}
+@container shell (max-width: 840px) {
+  .library {
+    padding: 32px 20px 72px;
+  }
+  .lb-c-when {
+    width: 0;
+  }
+  .lb-table .lb-when {
+    padding: 0;
+  }
+  .lb-when > span {
+    display: none;
+  }
+  .lb-c-st {
+    width: 168px;
+  }
+  .lb-lines > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .lb-tools {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 0;
+  }
+  .lb-table thead th {
+    position: static;
+  }
+}
+/* Too narrow for the two side by side: the section lies over the source's column, its close button leading back. */
+@media (max-width: 1000px) {
+  .lb-read {
+    position: absolute;
+    inset: 0 0 0 auto;
+    z-index: 2;
+    width: min(480px, calc(100vw - 32px));
+    border-right: 0;
+  }
+  .lb-read-top {
+    padding-left: 28px;
+  }
+  .lb-read-body {
+    padding: 0 28px 32px;
+  }
+}
+/* What takes the focus is never hidden under the search and the column names kept in view. */
+html:has(.library) {
+  scroll-padding-top: 112px;
+}
+
+/* ---------- a document staff added (pages/library/Added) ---------- */
+/* The heading with "Add document" at its right, no taller than the heading's line, so nothing under it moves. */
+.lb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.lb-add {
+  flex: none;
+}
+.lb-add .icon {
+  width: 14px;
+  height: 14px;
+}
+/* "Added by staff": a filled tag where an official page's link would be, and in the panel before the file's name */
+.lb-added {
+  height: 20px;
+  padding: 0 7px 0 5px;
+  font-size: 12px;
+  line-height: 20px;
+}
+.lb-from-added {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.lb-remove {
+  margin-top: 14px;
+}
+.lb-remove-confirm p {
+  margin: 0;
+}
+/* the dialog, floating over the page */
+.lb-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16vh 16px 16px;
+  background: rgba(21, 33, 59, 0.28);
+  animation: lb-read-in 0.12s var(--ease);
+}
+.lb-dialog {
+  width: min(420px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  padding: 18px 22px 20px;
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-pop);
+}
+.lb-dialog h2 {
+  margin: 0 0 4px;
+  font: 650 17px / 1.3 var(--sans);
+}
+.lb-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.lb-file-d {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.lb-file-d.is-chosen {
+  color: var(--ink-2);
+}
+.lb-file-n {
+  color: var(--ink);
+}
+.lb-dl-note {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.lb-dl-error:empty {
+  margin: 0;
+}
+.lb-dl-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lb-scrim {
+    animation: none;
+  }
+}

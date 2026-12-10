@@ -1,0 +1,66 @@
+/* The light table. Ink on paper on one warm page. A quote found word for word is yellow, one yellow everywhere it
+   means that; one that needs review is red, used quietly (the small solid triangle, the rule and the label, on a light
+   red tint); red also means a stop. Every mark also has a shape and a word. This file is the one source of the colours;
+   brand/DESIGN-LANGUAGE.md says what each means. */
+:root {
+  /* Ink */
+  --ink: #15213b;
+  --ink-2: #38445a;
+  --ink-3: #586377; /* 6.0:1 on paper, 5.8:1 on the page, 5.4:1 on its quiet panels */
+  --ink-4: #8b94a3; /* rules and decoration only */
+  /* Surfaces. Every screen is the warm page; the side menu and the quiet panels on it are the softer warm; cards and
+     sheets are white paper edged with the page's hairline, which is also every rule and divider. */
+  --page: #fbfaf8;
+  --page-soft: #f3f1ec;
+  --page-line: #e4e1da;
+  --paper: #ffffff;
+  /* A neutral tag (a status that is not a mark): one fill everywhere, on the page and on paper (1.2:1 on both; ink on
+     it 13:1, ink-3 4.9:1). The quiet tag (not started, archived) is the softer warm with ink-3. */
+  --tag: #eae7e0;
+  --read: #7e8899; /* ink-3 lightened: a read section */
+  --edge: #8894a4; /* the border of a button or a field: 3:1 on paper */
+  /* Found word for word: one yellow. It fills chips, tags and the lit words (ink on it 11.5:1) and is the rule beside
+     a found quote. A small solid mark (a section's cell in a strip, a tile, a flash) is the same yellow with its ink
+     edge, which carries the shape (yellow is 1.4:1 on paper). Ticks and text on yellow are ink. */
+  --found: #f8d878;
+  /* Needs review: red, used quietly. The small solid triangle, the rule beside the quote and the label are red
+     (6.5:1 on paper, 5.1:1 on the tint); a light red tint lies behind a chip, a tag or the marked words (ink on it
+     12.4:1). No dashed boxes, no large red areas. */
+  --review: #b3261e;
+  --review-tint: #f7ddda;
+  /* A stop (a draft that could not finish, the server not reached, a save that failed): the same red, elsewhere */
+  --stop: #b3261e;
+  /* MDRS practice and staff edits */
+  --practice: #0b6b64;
+  --practice-soft: #dcefed;
+  --edited: #5533b5;
+  --edited-soft: #efebfb;
+  --focus: #1f57d6;
+  --focus-ring: 0 0 0 3px rgba(31, 87, 214, 0.18);
+  /* The logo's own yellow: a brand colour, not a status */
+  --brand-lamp: #ffd43b;
+
+  /* Type: Public Sans for the tool, Literata for the document and the law */
+  --sans: "Public Sans Variable", "Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Literata Variable", "Literata", Georgia, "Times New Roman", serif;
+  --t-12: 12px;
+  --t-13: 13px;
+  --t-14: 14px;
+  --t-15: 15px;
+  --t-17: 17px;
+  --t-22: 22px;
+  --t-30: 30px;
+  --doc: 400 16.5px/1.62 var(--serif);
+  --doc-small: 400 15px/1.6 var(--serif);
+
+  /* Shape */
+  --r-sm: 4px;
+  --r: 7px;
+  --r-lg: 10px;
+  --bar-h: 48px; /* the slim bar of a working screen */
+  /* A sheet or a card on the warm page: its hairline edge and the softest shadow; a panel the same; a menu floats. */
+  --shadow-sheet: 0 0 0 1px var(--page-line), 0 1px 3px rgba(21, 33, 59, 0.05);
+  --shadow-panel: 0 0 0 1px var(--page-line), 0 1px 2px rgba(21, 33, 59, 0.04);
+  --shadow-pop: 0 0 0 1px rgba(21, 33, 59, 0.08), 0 12px 32px -8px rgba(21, 33, 59, 0.3);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

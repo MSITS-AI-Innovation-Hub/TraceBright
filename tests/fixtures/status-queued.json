@@ -1,0 +1,14 @@
+{
+  "run_id": "sample-new-procedure",
+  "request": "Draft a procedure for routine vocational rehabilitation case reviews",
+  "state": "queued",
+  "model": null,
+  "procedure_kind": null,
+  "researchers": [],
+  "notices": [],
+  "error": null,
+  "citations_checked": 0,
+  "citations_verified": 0,
+  "started": "2026-11-26T14:02:10+00:00",
+  "updated": "2026-11-26T14:02:10+00:00"
+}

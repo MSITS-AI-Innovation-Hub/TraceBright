@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="TraceBright">
+  <title>TraceBright</title>
+  <style>.s{fill:#15213B}@media (prefers-color-scheme:dark){.s{fill:#FFFFFF}}</style>
+  <path class="s" d="M6 4h4v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/>
+  <rect width="16" height="5" rx="1" fill="#FFD43B"/>
+</svg>

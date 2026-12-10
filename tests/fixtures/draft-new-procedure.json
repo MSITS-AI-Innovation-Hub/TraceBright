@@ -1,0 +1,954 @@
+{
+  "run_id": "sample-new-procedure",
+  "title": "Routine Case Review of OVR and OVRB Cases",
+  "procedure_kind": "new",
+  "sections": [
+    {
+      "number": 1,
+      "title": "Title and owner",
+      "blocks": [
+        {
+          "block_id": "1.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Routine Case Review of OVR and OVRB Cases. Program area: Program Integrity, Program Evaluation. Prepared by: Director of Program Evaluation. Draft for staff review; advisory only.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Purpose and scope",
+      "blocks": [
+        {
+          "block_id": "2.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Program Evaluation reviews sampled OVR and OVRB cases to see that they were handled on time, correctly and within federal and state rules. Objectives: support compliance, give independent oversight, give program staff timely feedback, and promote improvement through corrective-action follow-up. Scope: OVR and OVRB cases in [districts and case statuses — to be set]. OSDP casework is outside this draft.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Authority",
+      "blocks": [
+        {
+          "block_id": "3.b1",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Mississippi Code § 25-65 (internal auditing; chapter level); Mississippi Code § 25-65-9 (independence of audit functions)",
+          "citations": [
+            {
+              "section_ref": "ms-code-25-65#25-65-3",
+              "quote": "The purpose of this chapter is to establish a full-time program of internal auditing to assist in improving university, community/junior college and agency operations",
+              "label": "Mississippi Code § 25-65-3 (Purpose and application)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "ms-code-25-65#25-65-9",
+              "quote": "The internal audit organization shall have organizational status outside the agency's staff or line management functions or units subject to audit, and shall be free of operational and management responsibilities that would impair the ability to make independent audits of any aspects of the agency's operations.",
+              "label": "Mississippi Code § 25-65-9 (independence of audit functions)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "3.b2",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "34 CFR 361.12 (methods of administration); 34 CFR 361.41, 361.42, 361.43, 361.45, 361.47, 361.56 (the case requirements reviewed in 7.4-7.9)",
+          "citations": [
+            {
+              "section_ref": "34-cfr-361#361.12",
+              "quote": "These methods must include procedures to ensure accurate data collection and financial accountability.",
+              "label": "34 CFR 361.12",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.41",
+              "quote": "an eligibility determination must be made within 60 days, unless— (i) Exceptional and unforeseen circumstances beyond the control of the designated State unit preclude making an eligibility determination within 60 days and the designated State unit and the individual agree to a specific extension of time; or (ii) An exploration of the individual's abilities, capabilities, and capacity to perform in work situations is carried out",
+              "label": "34 CFR 361.41",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.42",
+              "quote": "A determination by qualified personnel that the applicant has a physical or mental impairment; (ii) A determination by qualified personnel that the applicant's physical or mental impairment constitutes or results in a substantial impediment to employment for the applicant",
+              "label": "34 CFR 361.42",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.43",
+              "quote": "Inform the individual in writing, supplemented as necessary by other appropriate modes of communication consistent with the informed choice of the individual, of the ineligibility determination, including the reasons for that determination",
+              "label": "34 CFR 361.43",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.45",
+              "quote": "The individualized plan for employment must be developed as soon as possible, but not later than 90 days after the date of determination of eligibility, unless the State unit and the eligible individual agree to the extension of that deadline to a specific date",
+              "label": "34 CFR 361.45",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.47",
+              "quote": "The designated State unit must maintain for each applicant and eligible individual a record of services that includes, to the extent pertinent, the following documentation",
+              "label": "34 CFR 361.47",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.56",
+              "quote": "The individual has maintained the employment outcome for an appropriate period of time, but not less than 90 days, necessary to ensure the stability of the employment outcome",
+              "label": "34 CFR 361.56",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "3.b3",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Miss. Admin. Code, Title 32, Part 21, Rule 1.1.4 (Case File Documentation)",
+          "citations": [
+            {
+              "section_ref": "ms-admin-code-32-21#1.1.4",
+              "quote": "A case file must be maintained for each applicant/client containing all required forms and case records.",
+              "label": "Miss. Admin. Code, Title 32, Part 21, Rule 1.1.4 (Case File Documentation)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "3.b4",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Program Evaluation OVR/OVRB Case Review Manual, CRM-1.1 to CRM-6.2 and § Scoring (synthetic)",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-1.1",
+              "quote": "Does the file hold the signed application, or the applicant's written request for services?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-1.1 (File documentation)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-1.2",
+              "quote": "Does the file show how the individual exercised informed choice in assessment and in the plan?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-1.2 (File documentation)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-2.1",
+              "quote": "Was eligibility decided within 60 days of the application? If not, does the file show exceptional and unforeseen circumstances and an agreed extension, or an exploration of abilities (trial work)?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-2.1 (Eligible)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-2.2",
+              "quote": "Does the file support an impairment, a substantial impediment to employment, and a counselor's finding that services are needed?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-2.2 (Eligible)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-3.1",
+              "quote": "Was the individualized plan for employment (IPE) developed within 90 days of the eligibility decision, or within an agreed extension?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.1 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-3.2",
+              "quote": "Is the IPE signed by the individual and approved and signed by a qualified counselor?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.2 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-3.3",
+              "quote": "Was the IPE reviewed at least annually with the individual?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.3 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-4.1",
+              "quote": "If the job is competitive, does the file verify pay at or above minimum wage and wages and benefits no less than the employer's usual for similar work?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-4.1 (Employed)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-5.1",
+              "quote": "Does the file show the individual kept the employment outcome for at least 90 days before closure?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-5.1 (Closed Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-5.2",
+              "quote": "Does the file show the individual and the counselor agreed the employment was satisfactory, and the individual was told about post-employment services?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-5.2 (Closed Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-6.1",
+              "quote": "Does the file explain the reason for closure?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-6.1 (Closed Other than Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-6.2",
+              "quote": "If closed as ineligible, did the individual receive written notice of the decision and its reasons?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-6.2 (Closed Other than Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#Scoring",
+              "quote": "Accuracy percentage = items met (Yes) / items applicable (Yes + No; leave out N/A). Report it per case and overall in the Review Summary.",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, § Scoring (Accuracy percentage)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "3.b5",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "IIA Standard 1110 (Organizational Independence)",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Roles and responsibilities",
+      "blocks": [
+        {
+          "block_id": "4.b1",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Program Auditor (Program Evaluation). Selects cases, reviews them against the manual and reports findings. Reports to the Director of Program Evaluation [to be confirmed].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "4.b2",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Director of Program Evaluation. Leads Program Evaluation; sets the sample parameters [to be confirmed]. Reports to the Director of Program Integrity [to be confirmed].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "4.b3",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Director of Program Integrity. Sets oversight strategy and reports to the Executive Director. Role in case reviews [to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "4.b4",
+          "kind": "bullet",
+          "heading": null,
+          "actor": null,
+          "text": "Counselors and district managers. Own the cases reviewed.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Accountability and standards",
+      "blocks": [
+        {
+          "block_id": "5.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Program Evaluation is separate from the units it reviews. Auditors follow the IIA standards and code of ethics: integrity, objectivity, confidentiality and due professional care, with conclusions supported by evidence. Auditors keep itineraries and an annual audit plan.",
+          "citations": [
+            {
+              "section_ref": "ms-code-25-65#25-65-9",
+              "quote": "The internal audit organization shall have organizational status outside the agency's staff or line management functions or units subject to audit, and shall be free of operational and management responsibilities that would impair the ability to make independent audits of any aspects of the agency's operations.",
+              "label": "Mississippi Code § 25-65-9 (independence of audit functions)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Review types",
+      "blocks": [
+        {
+          "block_id": "6.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "This procedure covers the routine OVR/OVRB case review only. Trigger or frequency: [to be set]. Fraud inquiries and specialty audit requests are separate review types and are not covered here.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Procedure",
+      "blocks": [
+        {
+          "block_id": "7.p1",
+          "kind": "paragraph",
+          "heading": "What the Program Auditor looks for",
+          "actor": null,
+          "text": "Compliance with federal and state rules, complete and accurate documentation, proper authorization and eligibility decisions, and evidence of timely service.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.p2",
+          "kind": "paragraph",
+          "heading": "Sampling process",
+          "actor": null,
+          "text": "Sample size, case statuses (Eligible, Service, Employed, Closed Rehabilitated, Closed Other than Rehabilitated), review period, districts and selection method: [to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.p3",
+          "kind": "paragraph",
+          "heading": "Tools and instruments",
+          "actor": null,
+          "text": "Program Evaluation OVR/OVRB Case Review Manual (checklist items CRM-1.1 to CRM-6.2); case records in [AACE, to be confirmed]; Review Summary.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.1",
+          "kind": "step",
+          "heading": "Steps",
+          "actor": "Director of Program Evaluation",
+          "text": "The Director of Program Evaluation sets the sample parameters: [sample size — to be set]; [case statuses — to be set]; [period and districts — to be set]; [selection method — to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.2",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "The Program Auditor selects the sample from [case list source — to be confirmed] using those parameters.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.3",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "The Program Auditor [notifies or does not notify the counselor and district manager before review — to be decided].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.4",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For every sampled case, the Program Auditor answers Yes, No or N/A on file documentation: the signed application or written request for services, and informed choice in assessment and plan.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-1.1",
+              "quote": "Does the file hold the signed application, or the applicant's written request for services?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-1.1 (File documentation)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-1.2",
+              "quote": "Does the file show how the individual exercised informed choice in assessment and in the plan?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-1.2 (File documentation)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "ms-admin-code-32-21#1.1.4",
+              "quote": "A case file must be maintained for each applicant/client containing all required forms and case records.",
+              "label": "Miss. Admin. Code, Title 32, Part 21, Rule 1.1.4 (Case File Documentation)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.41",
+              "quote": "Has completed and signed an agency application form; (B) Has completed a common intake application form in a one-stop center requesting vocational rehabilitation services; or (C) Has otherwise requested services from the designated State unit;",
+              "label": "34 CFR 361.41(b)(2)(i)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.47",
+              "quote": "Documentation describing the extent to which the applicant or eligible individual exercised informed choice regarding the provision of assessment services and the extent to which the eligible individual exercised informed choice in the development of the individualized plan for employment",
+              "label": "34 CFR 361.47(a)(7)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.5",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For Eligible cases, the Program Auditor checks that eligibility was decided within 60 days, or that the file shows a permitted exception (exceptional and unforeseen circumstances with an agreed extension, or trial work), and that the file supports the impairment, the substantial impediment and the counselor's finding.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-2.1",
+              "quote": "Was eligibility decided within 60 days of the application? If not, does the file show exceptional and unforeseen circumstances and an agreed extension, or an exploration of abilities (trial work)?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-2.1 (Eligible)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-2.2",
+              "quote": "Does the file support an impairment, a substantial impediment to employment, and a counselor's finding that services are needed?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-2.2 (Eligible)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.41",
+              "quote": "an eligibility determination must be made within 60 days, unless— (i) Exceptional and unforeseen circumstances beyond the control of the designated State unit preclude making an eligibility determination within 60 days and the designated State unit and the individual agree to a specific extension of time; or (ii) An exploration of the individual's abilities, capabilities, and capacity to perform in work situations is carried out",
+              "label": "34 CFR 361.41(b)(1)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.42",
+              "quote": "A determination by qualified personnel that the applicant has a physical or mental impairment; (ii) A determination by qualified personnel that the applicant's physical or mental impairment constitutes or results in a substantial impediment to employment for the applicant",
+              "label": "34 CFR 361.42(a)(1)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.6",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For Service cases, the Program Auditor checks that the IPE was developed within 90 days of eligibility or an agreed extension, was signed by the individual and approved and signed by a qualified counselor, and was reviewed at least annually.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-3.1",
+              "quote": "Was the individualized plan for employment (IPE) developed within 90 days of the eligibility decision, or within an agreed extension?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.1 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-3.2",
+              "quote": "Is the IPE signed by the individual and approved and signed by a qualified counselor?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.2 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-3.3",
+              "quote": "Was the IPE reviewed at least annually with the individual?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-3.3 (Service)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.45",
+              "quote": "The individualized plan for employment must be developed as soon as possible, but not later than 90 days after the date of determination of eligibility, unless the State unit and the eligible individual agree to the extension of that deadline to a specific date",
+              "label": "34 CFR 361.45(e)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.45",
+              "quote": "Agreed to and signed by the eligible individual or, as appropriate, the individual's representative; and (ii) Approved and signed by a qualified vocational rehabilitation counselor employed by the designated State unit",
+              "label": "34 CFR 361.45(d)(3)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.45",
+              "quote": "The individualized plan for employment must be reviewed at least once a year by a qualified vocational rehabilitation counselor together with the eligible individual",
+              "label": "34 CFR 361.45(d)(5)",
+              "check": "not_verified",
+              "reason": "quote_not_found"
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.7",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For Employed cases with a competitive job, the Program Auditor checks the file verifies minimum-wage pay and wages and benefits no less than the employer's usual.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-4.1",
+              "quote": "If the job is competitive, does the file verify pay at or above minimum wage and wages and benefits no less than the employer's usual for similar work?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-4.1 (Employed)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.47",
+              "quote": "verification that the individual is compensated at or above the minimum wage and that the individual's wage and level of benefits are not less than that customarily paid by the employer for the same or similar work performed by non-disabled individuals",
+              "label": "34 CFR 361.47(a)(9)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.8",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For Closed Rehabilitated cases, the Program Auditor checks the outcome was kept at least 90 days, both parties agreed it was satisfactory, and the individual was told about post-employment services.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-5.1",
+              "quote": "Does the file show the individual kept the employment outcome for at least 90 days before closure?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-5.1 (Closed Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-5.2",
+              "quote": "Does the file show the individual and the counselor agreed the employment was satisfactory, and the individual was told about post-employment services?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-5.2 (Closed Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.56",
+              "quote": "The individual has maintained the employment outcome for an appropriate period of time, but not less than 90 days, necessary to ensure the stability of the employment outcome",
+              "label": "34 CFR 361.56(b)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.56",
+              "quote": "the individual and the qualified rehabilitation counselor employed by the designated State unit consider the employment outcome to be satisfactory and agree that the individual is performing well in the employment. (d) Post-employment services. The individual is informed through appropriate modes of communication of the availability of post-employment services.",
+              "label": "34 CFR 361.56(c), (d)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.9",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "For Closed Other than Rehabilitated cases, the Program Auditor checks the file explains the closure and, for ineligibility, shows written notice with reasons.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#CRM-6.1",
+              "quote": "Does the file explain the reason for closure?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-6.1 (Closed Other than Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "crm-synthetic#CRM-6.2",
+              "quote": "If closed as ineligible, did the individual receive written notice of the decision and its reasons?",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, CRM-6.2 (Closed Other than Rehabilitated)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.47",
+              "quote": "Documentation that describes the justification for closing an applicant's or eligible individual's record of services if that closure is based on reasons other than ineligibility",
+              "label": "34 CFR 361.47(a)(3)",
+              "check": "verified",
+              "reason": null
+            },
+            {
+              "section_ref": "34-cfr-361#361.43",
+              "quote": "Inform the individual in writing, supplemented as necessary by other appropriate modes of communication consistent with the informed choice of the individual, of the ineligibility determination, including the reasons for that determination",
+              "label": "34 CFR 361.43(b)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.10",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "The Program Auditor calculates accuracy per case and overall as Yes items divided by Yes plus No items, leaving out N/A.",
+          "citations": [
+            {
+              "section_ref": "crm-synthetic#Scoring",
+              "quote": "Accuracy percentage = items met (Yes) / items applicable (Yes + No; leave out N/A). Report it per case and overall in the Review Summary.",
+              "label": "Program Evaluation OVR/OVRB Case Review Manual, § Scoring (Accuracy percentage)",
+              "check": "verified",
+              "reason": null
+            }
+          ],
+          "basis": "cited",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.11",
+          "kind": "step",
+          "heading": null,
+          "actor": "Program Auditor",
+          "text": "The Program Auditor records the per-case and overall results in the Review Summary and submits it to [recipient — to be set] by [deadline — to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        },
+        {
+          "block_id": "7.p4",
+          "kind": "paragraph",
+          "heading": "Submission process",
+          "actor": null,
+          "text": "Review Summary to [recipient] by [deadline]. Management then gets a chance to respond [format and period — to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Escalation",
+      "blocks": [
+        {
+          "block_id": "8.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Not covered by the available materials.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Reporting and feedback",
+      "blocks": [
+        {
+          "block_id": "9.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Program Integrity drafts each report, gives management a chance to answer, then issues the final report with dates for any corrective action. Report types, recipients, response period, follow-up review and corrective timelines for case reviews: [to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Training and updates",
+      "blocks": [
+        {
+          "block_id": "10.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Program Integrity staff attend the Department Annual Training and IIA seminars. Case-review training and how procedure changes are communicated: [to be set].",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Records",
+      "blocks": [
+        {
+          "block_id": "11.p1",
+          "kind": "paragraph",
+          "heading": null,
+          "actor": null,
+          "text": "Not covered by the available materials.",
+          "citations": [],
+          "basis": "none_identified",
+          "edited_by_staff": false
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "For staff review",
+      "blocks": []
+    }
+  ],
+  "flags": [
+    {
+      "flag_id": "flag-1",
+      "type": "missing_reference",
+      "block_id": "7.1",
+      "text": "No authority found for sample parameters; confirm none is required.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-2",
+      "type": "missing_reference",
+      "block_id": "7.2",
+      "text": "No authority found for case selection; confirm none is required.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-3",
+      "type": "missing_reference",
+      "block_id": "7.3",
+      "text": "No authority found for counselor notice before review; confirm none is required.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-4",
+      "type": "missing_reference",
+      "block_id": "7.11",
+      "text": "No authority or rule found for who receives the Review Summary or when.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-5",
+      "type": "missing_reference",
+      "block_id": "8.p1",
+      "text": "Nothing covers case reviews. The OSDP QA draft escalates to its director, then to the Director of Program Integrity if unavailable; staff to decide whether that applies.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-6",
+      "type": "missing_reference",
+      "block_id": "3.b5",
+      "text": "IIA Standard 1110 (Organizational Independence): the text of this standard is not held in the TraceBright library, so it could not be quoted or checked.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-7",
+      "type": "outdated_reference",
+      "block_id": "5.p1",
+      "text": "IIA Standard 1110, from the 2017 IIA Standards, replaced by the Global Internal Audit Standards on January 9, 2025. Possibly outdated.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-8",
+      "type": "outdated_reference",
+      "block_id": "7.4",
+      "text": "Miss. Admin. Code, Title 32, Part 21 says the Rehabilitation Act was \"amended in the 1998 Workforce Investment Act\"; WIOA replaced it in 2014. Part 21 may also be superseded by the proposed Part 10.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-9",
+      "type": "conflicting_reference",
+      "block_id": "7.4",
+      "text": "Part 21's table of contents numbers Case File Documentation 1.1.2; the body numbers it 1.1.4 (body 1.1.2 is Informed Choice). This draft uses 1.1.4, the body and manual numbering. Rule 1.1.4 requires a case file with required forms but does not mention a signed application; CRM-1.1 relies on 34 CFR 361.41(b)(2)(i) for that.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-10",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Sampling and trigger: sample size, statuses, period, districts, selection method, review frequency, counselor notice, and which manual sections apply to which sampled case. Who can answer: Director of Program Evaluation.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-11",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Is AACE the full case record for OVR/OVRB, and the source for the case list? Who can answer: Director of Program Evaluation.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-12",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Who receives the Review Summary and the report, deadlines, management response period, corrective timelines and follow-up? Who can answer: Director of Program Evaluation and Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-13",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Reporting lines in Section 4, and the Director of Program Integrity's role in case reviews. Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-14",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Records: where review files are stored, retention period, access. None of the materials say. Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-15",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Case-review training and how procedure changes are communicated. Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-16",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Mississippi Code § 25-65 and § 25-65-9 appear only in MDRS drafts and were not checked against a saved source. The Director's outline cites the chapter; another draft cites the section. Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-17",
+      "type": "open_question",
+      "block_id": null,
+      "text": "34 CFR 361.12 is cited in the Director's outline, not tied to case review. Is it the right authority for this procedure? Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-18",
+      "type": "open_question",
+      "block_id": null,
+      "text": "Is Title 32, Part 21 or the proposed Part 10 in force? Which IIA edition does MDRS follow? Who can answer: Director of Program Integrity.",
+      "raised_by": "writer",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-19",
+      "type": "outdated_reference",
+      "block_id": "3.b1",
+      "text": "Mississippi Code § 25-65 and § 25-65-9 comes from the 2013 edition of the Code; later amendments are not reflected. Check the current wording before relying on it.",
+      "raised_by": "code",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-20",
+      "type": "outdated_reference",
+      "block_id": "5.p1",
+      "text": "Mississippi Code § 25-65-9 comes from the 2013 edition of the Code; later amendments are not reflected. Check the current wording before relying on it.",
+      "raised_by": "code",
+      "resolved": false,
+      "resolution_note": null
+    },
+    {
+      "flag_id": "flag-21",
+      "type": "citation_not_verified",
+      "block_id": "7.6",
+      "text": "34 CFR 361.45(d)(5): The quoted words were not found in this section. Check the source before relying on this step.",
+      "raised_by": "code",
+      "resolved": false,
+      "resolution_note": null
+    }
+  ],
+  "lessons_applied": [],
+  "model": "us.anthropic.claude-opus-4-6-v1",
+  "state": "draft"
+}

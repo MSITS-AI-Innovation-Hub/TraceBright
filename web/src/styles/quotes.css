@@ -1,0 +1,1157 @@
+/* The report, quotes beside. The procedure on the left, each part's quoted words beside it; a source opens over the
+   quotes column and nothing else moves. One grammar: a status is a filled tag, a citation a numbered chip, an action
+   a bordered button, a place a link, a choice from a list a row, and text is text. Colours from tokens.css. */
+.qb {
+  position: relative;
+  display: grid;
+  grid-template-columns: 228px minmax(0, 1fr);
+  height: calc(100vh - var(--bar-h));
+  background: var(--page);
+  overflow: hidden;
+  font: 14px/1.45 var(--sans);
+  color: var(--ink);
+}
+.connection-bar + .qb {
+  height: calc(100dvh - var(--bar-h) - 37px);
+}
+.qb .num {
+  font-variant-numeric: tabular-nums;
+}
+.qb .btn-sm {
+  height: 26px;
+  padding: 0 9px;
+  gap: 6px;
+  font-size: 12.5px;
+}
+.qb .btn-sm.btn-icon {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+}
+.qb .btn-sm .icon {
+  width: 13px;
+  height: 13px;
+}
+.qb .btn kbd {
+  min-width: 16px;
+  font-size: 10.5px;
+  line-height: 14px;
+}
+.qb .btn-primary kbd {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+/* A status is a tag: short, filled, square-cornered, never pressed. */
+.qb-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 20px;
+  padding: 0 7px 0 5px;
+  border-radius: var(--r-sm);
+  background: var(--tag);
+  color: var(--ink);
+  font: 600 11.5px/20px var(--sans);
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+.qb-tag .icon {
+  width: 11px;
+  height: 11px;
+  color: var(--ink-3);
+}
+.qb-tag.t-found {
+  background: var(--found);
+}
+.qb-tag.t-found .icon {
+  color: var(--ink);
+}
+.qb-tag.t-review {
+  background: var(--review-tint);
+  color: var(--review);
+}
+.qb-tag.t-review .icon {
+  width: 9px;
+  height: 9px;
+  color: var(--review);
+}
+.qb-tag.t-flag .icon {
+  color: var(--ink);
+}
+.qb-tag.t-flag .icon {
+  width: 11px;
+  height: 11px;
+}
+.qb-tag.t-practice {
+  background: var(--practice-soft);
+}
+.qb-tag.t-practice .icon {
+  color: var(--practice);
+  width: 10px;
+  height: 10px;
+}
+.qb-tag.t-edited {
+  background: var(--edited-soft);
+}
+.qb-tag.t-edited .icon {
+  color: var(--edited);
+}
+.qb-tag.t-none,
+.qb-tag.t-done,
+.qb-tag.t-plain,
+.qb-tag.t-pending {
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.bar-mid .qb-tag {
+  height: 22px;
+}
+
+/* A citation is a numbered chip: yellow when its words were found, the small red triangle on the light red tint when it
+   needs review, a plain grey with a dot while staff's change waits for the check. Chosen: an ink ring, not a darker fill. */
+.qb-ref {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: 17px;
+  min-width: 19px;
+  padding: 0 4px;
+  margin: 0 1px 0 2px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: var(--found);
+  color: var(--ink);
+  font: 650 11px/17px var(--sans);
+  font-variant-numeric: tabular-nums;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
+button.qb-ref {
+  cursor: pointer;
+}
+button.qb-ref::after {
+  content: "";
+  position: absolute;
+  inset: -5px -1px;
+}
+.qb-ref.is-review {
+  background: var(--review-tint);
+  color: var(--review);
+}
+.qb-ref.is-pending {
+  background: var(--tag);
+  color: var(--ink-2);
+}
+.qb-ref .icon {
+  width: 8px;
+  height: 8px;
+}
+/* An older edition, proposed or repealed: the dagger after the number, as the Word file writes it, raised a little so
+   at the chip's size it reads as a mark, not a letter. */
+.qb-ref .dagger {
+  position: relative;
+  top: -0.2em;
+  margin-left: -1px;
+  font-size: 0.9em;
+}
+button.qb-ref:hover {
+  box-shadow: 0 0 0 1.5px var(--ink-3);
+}
+.qb-ref.is-on,
+button.qb-ref.is-on:hover {
+  box-shadow: 0 0 0 1.5px var(--ink);
+}
+button.qb-ref:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.qb-ref.is-md {
+  height: 20px;
+  min-width: 24px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 20px;
+  vertical-align: 0;
+}
+.qb-ref.is-key {
+  height: 14px;
+  min-width: 14px;
+  margin: 0;
+  padding: 0 3px;
+  vertical-align: 0;
+}
+.qb-ref.is-key .icon {
+  color: var(--ink);
+}
+.qb-ref.is-key.is-review .icon {
+  color: var(--review);
+}
+
+/* the rail */
+.qb-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 12px 10px 10px 12px;
+}
+.qb-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--r);
+  background: var(--page-line);
+}
+.qb-tabs button {
+  height: 28px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  color: var(--ink-2);
+  font: 600 12.5px var(--sans);
+}
+.qb-tabs button[aria-selected="true"] {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(21, 33, 59, 0.12);
+}
+.qb-tabs .n {
+  margin-left: 5px;
+  color: var(--ink-3);
+}
+.qb-rail-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.qb-rail-list ol,
+.qb-rail-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.qb .o-row {
+  display: grid;
+  grid-template-columns: 22px 1fr auto;
+  gap: 4px;
+  align-items: baseline;
+  padding: 5px 8px;
+  border-radius: var(--r);
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.3;
+  text-decoration: none;
+}
+.qb .o-row:hover,
+.qb .t-row:hover {
+  background: var(--page-soft);
+}
+.qb .o-row[aria-current] {
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
+}
+.qb .qo-n {
+  padding-right: 4px;
+  color: var(--ink-3);
+  font-weight: 600;
+  text-align: right;
+}
+.qb .qo-c {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.qb .qo-c .icon {
+  width: 11px;
+  height: 11px;
+}
+.qb .t-group {
+  padding: 8px 8px 3px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.qb .t-row {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 7px;
+  width: 100%;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: var(--r);
+  background: none;
+  text-align: left;
+  line-height: 1.3;
+}
+.qb .t-row.is-on {
+  background: var(--paper);
+}
+.qb .t-row .icon {
+  width: 13px;
+  height: 13px;
+  margin-top: 2px;
+  color: var(--ink-2);
+}
+.qb .t-row b {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.qb .t-row span span {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.qb .t-row.is-done b {
+  color: var(--ink-3);
+  font-weight: 500;
+  text-decoration: line-through;
+  text-decoration-color: var(--ink-4);
+}
+.qb .t-none {
+  padding: 8px;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+.qb-left {
+  padding: 10px 6px 0;
+  border-top: 1px solid var(--page-line);
+}
+.qb .left-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 12.5px;
+}
+.qb .left-h b {
+  color: var(--ink);
+  font-size: 14px;
+}
+.qb .segs {
+  display: flex;
+  gap: 3px;
+  margin: 7px 0 9px;
+}
+.qb .segs i {
+  flex: 1;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--page-line);
+}
+.qb .segs i.on {
+  background: var(--ink);
+}
+.qb .left-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 0;
+}
+
+/* the page */
+.qb-main {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+}
+.qb-stage {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  outline: none;
+}
+.qb-paper {
+  --gut: 62px;
+  --notes: clamp(430px, 44%, 500px);
+  position: relative;
+  width: min(1124px, calc(100% - 28px));
+  margin: 14px auto 60px;
+  padding: 30px 0 120px;
+  border-radius: var(--r-sm);
+  background: var(--paper);
+  box-shadow: var(--shadow-sheet);
+}
+.qb-head {
+  padding: 0 40px 0 var(--gut);
+}
+.qb .stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb-title {
+  margin: 0;
+  font: 600 27px/1.2 var(--serif);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.qb-head .story {
+  margin: 8px 0 0;
+}
+.qb-head .story-line {
+  margin: 0 0 0 -10px;
+  padding: 4px 10px;
+}
+/* The head of the report: figures in a ruled band, as on the first page of a published report. */
+.qb-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  margin: 14px 0 0;
+  padding-top: 9px;
+  border-top: 1px solid var(--ink);
+}
+.qb .fg-h {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 7px;
+  color: var(--ink-3);
+  font: 600 11.5px var(--sans);
+}
+.qb .fg-h b {
+  color: var(--ink);
+}
+.qb .fg-row {
+  display: flex;
+  gap: 26px;
+  margin: 0;
+}
+.qb .fc {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.qb .fc dd {
+  margin: 0;
+  font: 650 20px/1.05 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.qb .fc dt {
+  order: 2;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink-2);
+  font: 12px/1.3 var(--sans);
+  white-space: nowrap;
+}
+.qb .fc dt > .icon {
+  width: 12px;
+  height: 12px;
+}
+.qb .k-practice {
+  display: flex;
+  color: var(--practice);
+}
+.qb .k-edited {
+  display: flex;
+  color: var(--edited);
+}
+.qb .k-practice .icon,
+.qb .k-edited .icon {
+  width: 11px;
+  height: 11px;
+}
+
+.qb-cols {
+  position: relative;
+  margin-top: 16px;
+}
+.qb-cols::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: var(--notes);
+  width: 1px;
+  background: var(--page-line);
+}
+.qb .colnames {
+  display: grid;
+  grid-template-columns: var(--gut) minmax(0, 1fr) var(--notes);
+  padding: 7px 0;
+  border-top: 1px solid var(--page-line);
+  border-bottom: 1px solid var(--page-line);
+  background: var(--page-soft);
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.qb .colnames .cn-quotes {
+  padding-left: 20px;
+}
+.qb-sec {
+  padding-top: 22px;
+}
+.qb-sec-h {
+  display: grid;
+  grid-template-columns: var(--gut) 1fr;
+  margin: 0 0 2px;
+  padding-right: var(--notes);
+  font: 700 15px/1.3 var(--sans);
+  outline: none;
+}
+.qb-sec-n {
+  padding-right: 14px;
+  color: var(--ink-3);
+  font-weight: 600;
+  text-align: right;
+}
+
+/* a part: its words, its actions in a row kept under them, its quotes and tags beside */
+.qb-part {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--gut) minmax(0, 1fr) var(--notes);
+  padding: 4px 0 2px;
+  outline: none;
+}
+.qb-part.is-cur::before,
+.qb-part:focus-visible::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--ink);
+}
+.qb-part:focus-visible::before {
+  background: var(--focus);
+  box-shadow: 0 0 0 1px var(--focus);
+}
+.qb .p-no {
+  padding-right: 14px;
+  color: var(--ink-3);
+  font: 600 13px/27px var(--sans);
+  text-align: right;
+}
+.qb .p-main {
+  min-width: 0;
+  padding-right: 28px;
+}
+.qb .p-h {
+  margin: 4px 0 3px;
+  color: var(--ink-2);
+  font: 600 13px/1.3 var(--sans);
+}
+.qb .p-text {
+  margin: 0;
+  font: var(--doc);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.qb .p-text.is-empty .txt {
+  color: var(--ink-3);
+  font-style: italic;
+}
+.qb-part.is-note .p-text {
+  font: italic 400 15.5px/1.6 var(--serif);
+  color: var(--ink-2);
+}
+.qb .refs {
+  white-space: normal;
+}
+.qb .p-acts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  margin-top: 4px;
+}
+.qb .qb-editbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb .qb-edit {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin: 0;
+  padding: 2px 4px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--edited-soft);
+  box-shadow: 0 0 0 3px var(--edited-soft);
+  font: var(--doc);
+  color: var(--ink);
+  resize: none;
+  outline: none;
+}
+.qb-more {
+  position: relative;
+}
+.qb-more .pop-menu {
+  top: calc(100% + 4px);
+  left: 0;
+  right: auto;
+}
+.qb .p-notes {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  padding: 5px 18px 0 20px;
+}
+/* A quote is a row: it shows on hover that it can be chosen. */
+.qb-note {
+  display: block;
+  width: 100%;
+  padding: 1px 6px 2px 9px;
+  border: 0;
+  border-left: 3px solid var(--found);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: none;
+  text-align: left;
+}
+.qb-note.is-review {
+  border-left-color: var(--review);
+}
+.qb-note.is-pending {
+  border-left-color: var(--ink-4);
+}
+.qb-note:hover,
+.qb-note.is-on {
+  background: var(--page-soft);
+}
+.qb-note.is-on {
+  box-shadow: inset 0 0 0 1px var(--page-line);
+}
+.qb .nt-in {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--ink-2);
+  font: 13px/1.46 var(--serif);
+}
+.qb .nt-in .qb-ref {
+  margin: 0 5px 0 0;
+  vertical-align: 1px;
+}
+.qb .nt-in b {
+  margin-right: 5px;
+  color: var(--ink);
+  font: 600 12px var(--sans);
+}
+.qb .nt-in .qb-tag {
+  height: 17px;
+  margin-right: 5px;
+  font-size: 11px;
+  line-height: 17px;
+}
+.qb-qual {
+  margin-right: 5px;
+  color: var(--ink-3);
+  font: italic 400 12px var(--sans);
+}
+.qb .p-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0 0;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.qb-also {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 5px;
+  padding-left: 12px;
+  margin-right: 6px;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.qb-also .qb-ref {
+  margin: 0;
+  vertical-align: 0;
+}
+.qb-tagged {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+/* two words that take turns in one place, holding the room of the longer */
+.qb-swap {
+  display: inline-grid;
+}
+.qb-swap > span {
+  grid-area: 1 / 1;
+}
+.qb-swap > span[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+/* section 12: the items for staff, each a row */
+.qb-items {
+  padding: 4px calc(var(--notes) + 28px) 0 var(--gut);
+}
+.qb .fl-g {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  margin: 12px 0 2px;
+  color: var(--ink-3);
+  font: 600 12px var(--sans);
+}
+.qb-items ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.qb-fl {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: start;
+  width: 100%;
+  padding: 7px 6px;
+  border: 0;
+  border-top: 1px solid var(--page-line);
+  background: none;
+  font-size: 13px;
+  text-align: left;
+}
+.qb-fl:hover {
+  background: var(--page-soft);
+}
+.qb-fl.is-on {
+  background: var(--page-soft);
+  box-shadow: inset 2px 0 0 var(--ink);
+}
+.qb-fl > .icon {
+  width: 13px;
+  height: 13px;
+  margin-top: 3px;
+  color: var(--ink-2);
+}
+.qb-fl b {
+  font-weight: 600;
+}
+.qb-fl .fl-t {
+  display: block;
+  margin-top: 1px;
+  color: var(--ink-2);
+  font: 14.5px/1.45 var(--serif);
+}
+.qb-fl.is-done b,
+.qb-fl.is-done .fl-t {
+  color: var(--ink-3);
+}
+.qb-fl-note {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12.5px;
+  font-style: italic;
+}
+.qb-quiet {
+  color: var(--ink-3);
+}
+.qb-none {
+  padding: 4px 0 0 var(--gut);
+  color: var(--ink-3);
+}
+
+/* the sources, each once, with their numbered passages */
+.qb-sources > .s-src,
+.qb-sources > .qb-sec-h {
+  margin-right: 60px;
+}
+.qb .s-src {
+  margin-left: var(--gut);
+  padding: 12px 0 4px;
+  border-top: 1px solid var(--page-line);
+}
+.qb .s-src h3 {
+  margin: 0;
+  font: 600 15px/1.35 var(--serif);
+}
+.qb .s-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: 3px 0 7px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb .s-quotes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.qb .s-quotes li {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 6px;
+  align-items: baseline;
+  padding: 3px 0;
+  font-size: 12.5px;
+}
+.qb .s-quotes .qb-ref {
+  justify-self: end;
+  margin: 0;
+  vertical-align: 0;
+}
+.qb .s-quotes b {
+  font-weight: 600;
+}
+.qb .s-q {
+  color: var(--ink-2);
+  font: 14px/1.5 var(--serif);
+}
+.qb .s-u {
+  color: var(--ink-3);
+}
+.qb .s-u .link-btn {
+  font-weight: 500;
+}
+
+/* what opens over the quotes column: the source, an open item, finalizing */
+.qb-page {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 10px 16px 14px 18px;
+  border-left: 1px solid var(--ink-3);
+  background: var(--paper);
+  box-shadow: -10px 0 26px rgba(21, 33, 59, 0.1);
+  overflow-y: auto;
+  outline: none;
+  animation: qb-arrive 140ms var(--ease);
+}
+.qb-page[hidden] {
+  display: none;
+}
+@keyframes qb-arrive {
+  from {
+    opacity: 0;
+  }
+}
+.qb .sp-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--page-line);
+}
+.qb .sp-title {
+  margin: 0;
+  font: 700 13px var(--sans);
+  outline: none;
+}
+.qb .sp-top .gap {
+  flex: 1;
+}
+.qb .sp-top .pos {
+  margin-right: 2px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb .d-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.qb-of {
+  margin-left: 6px;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.qb .d-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  min-width: 0;
+}
+.qb .d-label {
+  font-size: 14px;
+  font-weight: 700;
+}
+.qb .d-reason {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 12.5px;
+}
+.qb-cmp {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 1px 0 2px 10px;
+  border-left: 3px solid var(--review);
+}
+.qb-cmp-l {
+  color: var(--ink-3);
+  font: 600 11.5px var(--sans);
+}
+.qb-cmp q {
+  color: var(--ink);
+  font: 14px/1.5 var(--serif);
+}
+.qb-cmp u,
+.qb mark.near u {
+  font-weight: 600;
+  text-decoration: underline 2px var(--ink);
+  text-underline-offset: 3px;
+}
+.qb .src-h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 8px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb .src-h b {
+  flex-basis: 100%;
+  color: var(--ink);
+  font: 600 14px var(--serif);
+}
+.qb .src-h b span {
+  margin-left: 6px;
+  color: var(--ink-3);
+  font: 400 12.5px var(--sans);
+}
+.qb .src-h .link-btn {
+  font-weight: 500;
+  color: var(--ink);
+}
+.qb-tag.is-warn .icon {
+  color: var(--ink-2);
+}
+.qb-src-text {
+  flex: 1 1 auto;
+  min-height: 160px;
+  padding: 2px 12px 2px 14px;
+  border-left: 2px solid var(--page-line);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: var(--ink-2);
+  font: 15.5px/1.6 var(--serif);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.qb-src-text .nl {
+  display: block;
+  height: 9px;
+}
+.qb-src-text.is-loading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 6px;
+}
+.qb mark.lit {
+  border-radius: 2px;
+  background: var(--found);
+  color: var(--ink);
+  box-shadow: 0 0 0 2px var(--found);
+}
+.qb mark.near {
+  border-radius: 2px;
+  background: var(--review-tint);
+  color: var(--ink);
+  box-shadow: 0 0 0 2px var(--review-tint);
+}
+.qb .used {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.qb .used .link-btn {
+  font-weight: 500;
+  color: var(--ink);
+}
+.qb .sp-foot,
+.qb .f-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.qb .f-text {
+  margin: 0;
+  color: var(--ink);
+  font: 15px/1.5 var(--serif);
+}
+.qb textarea.note {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--edge);
+  border-radius: var(--r);
+  background: var(--paper);
+  color: var(--ink);
+  font: 13.5px/1.4 var(--sans);
+  resize: vertical;
+}
+.qb textarea.note:focus {
+  border-color: var(--focus);
+  box-shadow: var(--focus-ring);
+  outline: none;
+}
+.qb .ba {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 12px;
+  margin: 0;
+  color: var(--ink-2);
+  font: 14px/1.5 var(--serif);
+}
+.qb .ba dt {
+  color: var(--ink-3);
+  font: 600 12px/1.9 var(--sans);
+}
+.qb .ba dd {
+  margin: 0;
+}
+.qb-page .change {
+  margin: 0;
+}
+.qb-assist .assist {
+  margin: 0;
+}
+.qb-page .fin {
+  margin: 0;
+  box-shadow: none;
+  padding: 4px 0;
+}
+.qb-page .panel {
+  box-shadow: none;
+}
+
+/* the keys */
+.qb-keys {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  display: grid;
+  place-items: center;
+  background: rgba(251, 250, 248, 0.72);
+}
+.qb .keys-card {
+  width: 340px;
+  padding: 14px 18px 18px;
+  border: 1px solid var(--page-line);
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-pop);
+}
+.qb .keys-card h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+.qb .keys-card dl {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.qb .keys-card dl > div {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 10px;
+}
+.qb .keys-card dt {
+  display: flex;
+  gap: 3px;
+}
+.qb .keys-card dd {
+  margin: 0;
+}
+
+/* narrower windows (and zoomed in): the rail goes, the quotes sit under each part, a source opens at the right */
+@container shell (max-width: 1044px) {
+  .qb {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .qb-rail {
+    display: none;
+  }
+  .qb-paper {
+    --notes: 0px;
+    --gut: 44px;
+  }
+  .qb-head {
+    padding-right: 20px;
+  }
+  .qb-cols::after,
+  .qb .colnames .cn-quotes {
+    display: none;
+  }
+  .qb .colnames {
+    grid-template-columns: var(--gut) 1fr;
+  }
+  .qb-part {
+    grid-template-columns: var(--gut) minmax(0, 1fr);
+  }
+  .qb .p-notes {
+    grid-column: 2;
+    padding: 2px 20px 4px 0;
+  }
+  .qb .p-main {
+    padding-right: 20px;
+  }
+  .qb-items {
+    padding-right: 20px;
+  }
+  .qb-sources > .s-src,
+  .qb-sources > .qb-sec-h {
+    margin-right: 20px;
+  }
+  .qb-page {
+    position: fixed;
+    top: var(--bar-h);
+    right: 0;
+    left: auto;
+    width: min(480px, 100vw);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qb-page {
+    animation: none;
+  }
+}

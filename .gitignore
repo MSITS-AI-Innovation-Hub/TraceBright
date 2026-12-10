@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Built and runtime data: the library build, drafts, run files and lessons never go in git
+/build/
+/runs/
+/runs-local/
+/library/
+
+# Settings and keys
+.env
+.env.local
+infra/.build/
+infra/probe/
+
+# The page
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+web/screenshots/
+*.tsbuildinfo
+
+.DS_Store

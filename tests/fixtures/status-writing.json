@@ -1,0 +1,42 @@
+{
+  "run_id": "sample-new-procedure",
+  "request": "Draft a procedure for routine vocational rehabilitation case reviews",
+  "state": "writing",
+  "model": "us.anthropic.claude-opus-4-6-v1",
+  "procedure_kind": "new",
+  "researchers": [
+    {
+      "angle": "Federal VR case requirements (34 CFR 361)",
+      "state": "done",
+      "sections_read": 14,
+      "findings": 9,
+      "note": null
+    },
+    {
+      "angle": "Mississippi rules and code",
+      "state": "done",
+      "sections_read": 9,
+      "findings": 6,
+      "note": "Part 21 read from the saved copy."
+    },
+    {
+      "angle": "Audit independence and the case review manual",
+      "state": "done",
+      "sections_read": 5,
+      "findings": 4,
+      "note": null
+    }
+  ],
+  "notices": [
+    {
+      "time": "2026-11-26T14:03:41+00:00",
+      "level": "warning",
+      "message": "www.sos.ms.gov did not respond. TraceBright used the copy saved on 2026-11-26."
+    }
+  ],
+  "error": null,
+  "citations_checked": 0,
+  "citations_verified": 0,
+  "started": "2026-11-26T14:02:10+00:00",
+  "updated": "2026-11-26T14:06:18+00:00"
+}

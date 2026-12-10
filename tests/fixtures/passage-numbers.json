@@ -1,0 +1,358 @@
+{
+ "draft": "draft-new-procedure.json",
+ "rule": "Each distinct quoted passage (the same section_ref and the same quoted words, each run of white space taken as one space and the ends trimmed) is numbered 1, 2, 3 in order of first appearance, walking sections 1 to 12 in order, parts in order and citations in order. The same passage cited again keeps its number. Made by export/numbering.py passage_numbers.",
+ "citations": [
+  {
+   "block_id": "3.b1",
+   "number": 1
+  },
+  {
+   "block_id": "3.b1",
+   "number": 2
+  },
+  {
+   "block_id": "3.b2",
+   "number": 3
+  },
+  {
+   "block_id": "3.b2",
+   "number": 4
+  },
+  {
+   "block_id": "3.b2",
+   "number": 5
+  },
+  {
+   "block_id": "3.b2",
+   "number": 6
+  },
+  {
+   "block_id": "3.b2",
+   "number": 7
+  },
+  {
+   "block_id": "3.b2",
+   "number": 8
+  },
+  {
+   "block_id": "3.b2",
+   "number": 9
+  },
+  {
+   "block_id": "3.b3",
+   "number": 10
+  },
+  {
+   "block_id": "3.b4",
+   "number": 11
+  },
+  {
+   "block_id": "3.b4",
+   "number": 12
+  },
+  {
+   "block_id": "3.b4",
+   "number": 13
+  },
+  {
+   "block_id": "3.b4",
+   "number": 14
+  },
+  {
+   "block_id": "3.b4",
+   "number": 15
+  },
+  {
+   "block_id": "3.b4",
+   "number": 16
+  },
+  {
+   "block_id": "3.b4",
+   "number": 17
+  },
+  {
+   "block_id": "3.b4",
+   "number": 18
+  },
+  {
+   "block_id": "3.b4",
+   "number": 19
+  },
+  {
+   "block_id": "3.b4",
+   "number": 20
+  },
+  {
+   "block_id": "3.b4",
+   "number": 21
+  },
+  {
+   "block_id": "3.b4",
+   "number": 22
+  },
+  {
+   "block_id": "3.b4",
+   "number": 23
+  },
+  {
+   "block_id": "5.p1",
+   "number": 2
+  },
+  {
+   "block_id": "7.4",
+   "number": 11
+  },
+  {
+   "block_id": "7.4",
+   "number": 12
+  },
+  {
+   "block_id": "7.4",
+   "number": 10
+  },
+  {
+   "block_id": "7.4",
+   "number": 24
+  },
+  {
+   "block_id": "7.4",
+   "number": 25
+  },
+  {
+   "block_id": "7.5",
+   "number": 13
+  },
+  {
+   "block_id": "7.5",
+   "number": 14
+  },
+  {
+   "block_id": "7.5",
+   "number": 4
+  },
+  {
+   "block_id": "7.5",
+   "number": 5
+  },
+  {
+   "block_id": "7.6",
+   "number": 15
+  },
+  {
+   "block_id": "7.6",
+   "number": 16
+  },
+  {
+   "block_id": "7.6",
+   "number": 17
+  },
+  {
+   "block_id": "7.6",
+   "number": 7
+  },
+  {
+   "block_id": "7.6",
+   "number": 26
+  },
+  {
+   "block_id": "7.6",
+   "number": 27
+  },
+  {
+   "block_id": "7.7",
+   "number": 18
+  },
+  {
+   "block_id": "7.7",
+   "number": 28
+  },
+  {
+   "block_id": "7.8",
+   "number": 19
+  },
+  {
+   "block_id": "7.8",
+   "number": 20
+  },
+  {
+   "block_id": "7.8",
+   "number": 9
+  },
+  {
+   "block_id": "7.8",
+   "number": 29
+  },
+  {
+   "block_id": "7.9",
+   "number": 21
+  },
+  {
+   "block_id": "7.9",
+   "number": 22
+  },
+  {
+   "block_id": "7.9",
+   "number": 30
+  },
+  {
+   "block_id": "7.9",
+   "number": 6
+  },
+  {
+   "block_id": "7.10",
+   "number": 23
+  }
+ ],
+ "passages": [
+  {
+   "number": 1,
+   "section_ref": "ms-code-25-65#25-65-3",
+   "quote": "The purpose of this chapter is to establish a full-time program of internal auditing to assist in improving university, community/junior college and agency operations"
+  },
+  {
+   "number": 2,
+   "section_ref": "ms-code-25-65#25-65-9",
+   "quote": "The internal audit organization shall have organizational status outside the agency's staff or line management functions or units subject to audit, and shall be free of operational and management responsibilities that would impair the ability to make independent audits of any aspects of the agency's operations."
+  },
+  {
+   "number": 3,
+   "section_ref": "34-cfr-361#361.12",
+   "quote": "These methods must include procedures to ensure accurate data collection and financial accountability."
+  },
+  {
+   "number": 4,
+   "section_ref": "34-cfr-361#361.41",
+   "quote": "an eligibility determination must be made within 60 days, unless— (i) Exceptional and unforeseen circumstances beyond the control of the designated State unit preclude making an eligibility determination within 60 days and the designated State unit and the individual agree to a specific extension of time; or (ii) An exploration of the individual's abilities, capabilities, and capacity to perform in work situations is carried out"
+  },
+  {
+   "number": 5,
+   "section_ref": "34-cfr-361#361.42",
+   "quote": "A determination by qualified personnel that the applicant has a physical or mental impairment; (ii) A determination by qualified personnel that the applicant's physical or mental impairment constitutes or results in a substantial impediment to employment for the applicant"
+  },
+  {
+   "number": 6,
+   "section_ref": "34-cfr-361#361.43",
+   "quote": "Inform the individual in writing, supplemented as necessary by other appropriate modes of communication consistent with the informed choice of the individual, of the ineligibility determination, including the reasons for that determination"
+  },
+  {
+   "number": 7,
+   "section_ref": "34-cfr-361#361.45",
+   "quote": "The individualized plan for employment must be developed as soon as possible, but not later than 90 days after the date of determination of eligibility, unless the State unit and the eligible individual agree to the extension of that deadline to a specific date"
+  },
+  {
+   "number": 8,
+   "section_ref": "34-cfr-361#361.47",
+   "quote": "The designated State unit must maintain for each applicant and eligible individual a record of services that includes, to the extent pertinent, the following documentation"
+  },
+  {
+   "number": 9,
+   "section_ref": "34-cfr-361#361.56",
+   "quote": "The individual has maintained the employment outcome for an appropriate period of time, but not less than 90 days, necessary to ensure the stability of the employment outcome"
+  },
+  {
+   "number": 10,
+   "section_ref": "ms-admin-code-32-21#1.1.4",
+   "quote": "A case file must be maintained for each applicant/client containing all required forms and case records."
+  },
+  {
+   "number": 11,
+   "section_ref": "crm-synthetic#CRM-1.1",
+   "quote": "Does the file hold the signed application, or the applicant's written request for services?"
+  },
+  {
+   "number": 12,
+   "section_ref": "crm-synthetic#CRM-1.2",
+   "quote": "Does the file show how the individual exercised informed choice in assessment and in the plan?"
+  },
+  {
+   "number": 13,
+   "section_ref": "crm-synthetic#CRM-2.1",
+   "quote": "Was eligibility decided within 60 days of the application? If not, does the file show exceptional and unforeseen circumstances and an agreed extension, or an exploration of abilities (trial work)?"
+  },
+  {
+   "number": 14,
+   "section_ref": "crm-synthetic#CRM-2.2",
+   "quote": "Does the file support an impairment, a substantial impediment to employment, and a counselor's finding that services are needed?"
+  },
+  {
+   "number": 15,
+   "section_ref": "crm-synthetic#CRM-3.1",
+   "quote": "Was the individualized plan for employment (IPE) developed within 90 days of the eligibility decision, or within an agreed extension?"
+  },
+  {
+   "number": 16,
+   "section_ref": "crm-synthetic#CRM-3.2",
+   "quote": "Is the IPE signed by the individual and approved and signed by a qualified counselor?"
+  },
+  {
+   "number": 17,
+   "section_ref": "crm-synthetic#CRM-3.3",
+   "quote": "Was the IPE reviewed at least annually with the individual?"
+  },
+  {
+   "number": 18,
+   "section_ref": "crm-synthetic#CRM-4.1",
+   "quote": "If the job is competitive, does the file verify pay at or above minimum wage and wages and benefits no less than the employer's usual for similar work?"
+  },
+  {
+   "number": 19,
+   "section_ref": "crm-synthetic#CRM-5.1",
+   "quote": "Does the file show the individual kept the employment outcome for at least 90 days before closure?"
+  },
+  {
+   "number": 20,
+   "section_ref": "crm-synthetic#CRM-5.2",
+   "quote": "Does the file show the individual and the counselor agreed the employment was satisfactory, and the individual was told about post-employment services?"
+  },
+  {
+   "number": 21,
+   "section_ref": "crm-synthetic#CRM-6.1",
+   "quote": "Does the file explain the reason for closure?"
+  },
+  {
+   "number": 22,
+   "section_ref": "crm-synthetic#CRM-6.2",
+   "quote": "If closed as ineligible, did the individual receive written notice of the decision and its reasons?"
+  },
+  {
+   "number": 23,
+   "section_ref": "crm-synthetic#Scoring",
+   "quote": "Accuracy percentage = items met (Yes) / items applicable (Yes + No; leave out N/A). Report it per case and overall in the Review Summary."
+  },
+  {
+   "number": 24,
+   "section_ref": "34-cfr-361#361.41",
+   "quote": "Has completed and signed an agency application form; (B) Has completed a common intake application form in a one-stop center requesting vocational rehabilitation services; or (C) Has otherwise requested services from the designated State unit;"
+  },
+  {
+   "number": 25,
+   "section_ref": "34-cfr-361#361.47",
+   "quote": "Documentation describing the extent to which the applicant or eligible individual exercised informed choice regarding the provision of assessment services and the extent to which the eligible individual exercised informed choice in the development of the individualized plan for employment"
+  },
+  {
+   "number": 26,
+   "section_ref": "34-cfr-361#361.45",
+   "quote": "Agreed to and signed by the eligible individual or, as appropriate, the individual's representative; and (ii) Approved and signed by a qualified vocational rehabilitation counselor employed by the designated State unit"
+  },
+  {
+   "number": 27,
+   "section_ref": "34-cfr-361#361.45",
+   "quote": "The individualized plan for employment must be reviewed at least once a year by a qualified vocational rehabilitation counselor together with the eligible individual"
+  },
+  {
+   "number": 28,
+   "section_ref": "34-cfr-361#361.47",
+   "quote": "verification that the individual is compensated at or above the minimum wage and that the individual's wage and level of benefits are not less than that customarily paid by the employer for the same or similar work performed by non-disabled individuals"
+  },
+  {
+   "number": 29,
+   "section_ref": "34-cfr-361#361.56",
+   "quote": "the individual and the qualified rehabilitation counselor employed by the designated State unit consider the employment outcome to be satisfactory and agree that the individual is performing well in the employment. (d) Post-employment services. The individual is informed through appropriate modes of communication of the availability of post-employment services."
+  },
+  {
+   "number": 30,
+   "section_ref": "34-cfr-361#361.47",
+   "quote": "Documentation that describes the justification for closing an applicant's or eligible individual's record of services if that closure is based on reasons other than ineligibility"
+  }
+ ]
+}

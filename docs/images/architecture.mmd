@@ -1,0 +1,49 @@
+flowchart TB
+    %% TraceBright as released: hosting, API, runtime, models, data (infra/README.md, core/modes.py).
+    %% Drawn with beautiful-mermaid on a warm page: background #FBFAF8, text and lines #15213B, boxes #FFFFFF edged #8894A4;
+    %% group headers #F3F1EC; the PNG is the SVG at 2400 px wide.
+    subgraph ASK["Asking"]
+        direction LR
+        P(["Program Integrity staff<br/>in a web browser"])
+        WEB["The page<br/>AWS Amplify Hosting<br/>React and TypeScript"]
+        API["The API<br/>AWS Lambda function URL<br/>access key in Parameter Store"]
+        P -->|one sentence| WEB -->|status about once a second| API
+    end
+    subgraph RT["The engine · Amazon Bedrock AgentCore Runtime, one session kept loaded"]
+        direction LR
+        S1["12 searches<br/>by code"]
+        S2["A plan<br/>in one turn"]
+        S3["Researchers<br/>in parallel"]
+        S4["Six writers"]
+        S5["Last check<br/>editor, claim check,<br/>final check"]
+        CODE["The draft: every quote<br/>checked by code<br/>word for word"]
+        S1 --> S2 --> S3 --> S4 --> S5
+        S5 --> CODE
+    end
+    subgraph MOD["The models · one retry, then the draft stops"]
+        direction LR
+        OR["Default · through OpenRouter, outside AWS<br/>Professional: Claude Haiku 5.5<br/>Expert: Sonnet 5.5 with Haiku 5.5<br/>key in AWS Secrets Manager"]
+        BR["Switched on in Settings · Amazon Bedrock<br/>Professional: Opus 4.5, Haiku 4.5, Sonnet 4.5<br/>Expert: Opus 4.5 with Sonnet 4.5"]
+        OR --- BR
+    end
+    subgraph DAT["What the engine reads and keeps"]
+        direction LR
+        KB[("Bedrock Knowledge Base<br/>search by meaning<br/>S3 Vectors · Nova 2")]
+        DATA[("Amazon S3 data bucket<br/>library · drafts · status<br/>lessons · settings")]
+        GOV["Official .gov sites<br/>for current text"]
+        OFF["AgentCore Memory and<br/>web search: blocked<br/>on this account"]
+        KB --- DATA --- GOV --- OFF
+    end
+    ASK -->|starts a draft with a Cognito token| RT
+    RT ==>|every model call| MOD
+    RT -.-|reads and saves| DAT
+    classDef found fill:#F8D878,stroke:#15213B,color:#15213B
+    classDef person fill:#FFFFFF,stroke:#15213B,stroke-width:2px,color:#15213B
+    classDef main fill:#FFFFFF,stroke:#15213B,stroke-width:2px,color:#15213B
+    classDef quiet fill:#F3F1EC,stroke:#8B94A3,stroke-dasharray:4 3,color:#586377
+    class CODE found
+    class P person
+    class OR main
+    class BR,OFF quiet
+    linkStyle 6 stroke:#15213B,stroke-width:3px
+    linkStyle 7,8,9,10 stroke:#FBFAF8,stroke-width:0px

@@ -1,0 +1,22 @@
+[
+ {
+  "topic": "Sample gap: a licensed standard",
+  "text": "A professional standard the procedures cite is licensed, so the library holds only its index. Check each part that rests on it against the licensed text."
+ },
+ {
+  "topic": "Sample gap: an older edition",
+  "text": "One state code chapter is held only in an older edition, because the official site blocks automated download. Check it against the current text."
+ },
+ {
+  "topic": "Sample gap: internal manuals",
+  "text": "The agency's internal manuals are not public. The prototype uses one synthetic manual in their place."
+ },
+ {
+  "topic": "Sample gap: which rule set is in force",
+  "text": "Two versions of one state rule set are held, and the library cannot tell which is in force. Staff decide."
+ },
+ {
+  "topic": "Sample gap: pictures of tables",
+  "text": "One federal rule publishes its tables as pictures, so only one table is typed out. Read the others in the official copy."
+ }
+]

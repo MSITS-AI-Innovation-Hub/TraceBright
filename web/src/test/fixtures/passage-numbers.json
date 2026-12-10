@@ -1,0 +1,191 @@
+{
+  "about": "Made-up draft that pins the passage numbering rule shared by the page (src/lib/passages.ts) and the Word file (export/numbering.py). A passage repeats across parts and sections, one repeat differs only in white space, and the same words from another section are a different passage. `expected` gives each citation's number in reading order: sections 1 to 12, parts in order, citations in order.",
+  "draft": {
+    "run_id": "fixture-passages",
+    "title": "Numbering fixture",
+    "procedure_kind": "new",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Title and owner",
+        "blocks": []
+      },
+      {
+        "number": 2,
+        "title": "Purpose and scope",
+        "blocks": [
+          {
+            "block_id": "2.p1",
+            "kind": "paragraph",
+            "text": "Why the review is done.",
+            "basis": "cited",
+            "citations": [
+              {
+                "section_ref": "src-b#1",
+                "quote": "the review is done each quarter",
+                "label": "B 1",
+                "check": "verified"
+              },
+              {
+                "section_ref": "src-a#1",
+                "quote": "the agency keeps records",
+                "label": "A 1",
+                "check": "verified"
+              }
+            ]
+          },
+          {
+            "block_id": "2.p2",
+            "kind": "paragraph",
+            "text": "No source for this one.",
+            "basis": "none_identified",
+            "citations": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Authority",
+        "blocks": [
+          {
+            "block_id": "3.b1",
+            "kind": "bullet",
+            "text": "The records rule.",
+            "basis": "cited",
+            "citations": [
+              {
+                "section_ref": "src-a#1",
+                "quote": "the agency keeps records",
+                "label": "A 1",
+                "check": "verified"
+              },
+              {
+                "section_ref": "src-a#2",
+                "quote": "files are kept for three years",
+                "label": "A 2",
+                "check": "verified"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Roles and responsibilities",
+        "blocks": []
+      },
+      {
+        "number": 5,
+        "title": "Accountability and standards",
+        "blocks": []
+      },
+      {
+        "number": 6,
+        "title": "Review types",
+        "blocks": []
+      },
+      {
+        "number": 7,
+        "title": "Procedure",
+        "blocks": [
+          {
+            "block_id": "7.1",
+            "kind": "step",
+            "text": "Check the file.",
+            "basis": "cited",
+            "citations": [
+              {
+                "section_ref": "src-a#2",
+                "quote": "files are kept for three years",
+                "label": "A 2",
+                "check": "verified"
+              },
+              {
+                "section_ref": "src-b#1",
+                "quote": "the review is done each quarter",
+                "label": "B 1",
+                "check": "verified"
+              },
+              {
+                "section_ref": "src-a#3",
+                "quote": "a new passage in section three",
+                "label": "A 3",
+                "check": "not_verified",
+                "reason": "quote_not_found"
+              }
+            ],
+            "actor": "Program Auditor"
+          },
+          {
+            "block_id": "7.2",
+            "kind": "step",
+            "text": "Record the result.",
+            "basis": "cited",
+            "citations": [
+              {
+                "section_ref": "src-a#2",
+                "quote": "files are  kept\nfor three years ",
+                "label": "A 2",
+                "check": "verified"
+              },
+              {
+                "section_ref": "src-c#9",
+                "quote": "files are kept for three years",
+                "label": "C 9",
+                "check": "verified"
+              }
+            ],
+            "actor": "Program Auditor"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Escalation",
+        "blocks": []
+      },
+      {
+        "number": 9,
+        "title": "Reporting and feedback",
+        "blocks": []
+      },
+      {
+        "number": 10,
+        "title": "Training and updates",
+        "blocks": []
+      },
+      {
+        "number": 11,
+        "title": "Records",
+        "blocks": []
+      },
+      {
+        "number": 12,
+        "title": "For staff review",
+        "blocks": []
+      }
+    ],
+    "flags": [],
+    "lessons_applied": []
+  },
+  "expected": {
+    "2.p1": [
+      1,
+      2
+    ],
+    "3.b1": [
+      2,
+      3
+    ],
+    "7.1": [
+      3,
+      1,
+      4
+    ],
+    "7.2": [
+      3,
+      5
+    ]
+  },
+  "count": 5
+}

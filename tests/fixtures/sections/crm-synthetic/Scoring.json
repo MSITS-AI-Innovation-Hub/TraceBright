@@ -1,0 +1,14 @@
+{
+  "source_id": "crm-synthetic",
+  "section_id": "Scoring",
+  "citation": "Program Evaluation OVR/OVRB Case Review Manual, § Scoring",
+  "heading": "Accuracy percentage",
+  "text": "Accuracy percentage = items met (Yes) / items applicable (Yes + No; leave out N/A). Report it per case and overall in the Review Summary.",
+  "kind": "manual",
+  "jurisdiction": "mdrs",
+  "status": "synthetic",
+  "status_note": "",
+  "url": "synthetic",
+  "retrieved": "2026-11-26",
+  "origin": "library"
+}

@@ -1,0 +1,1069 @@
+/* ---------- the stage: the run drawn large while a draft is made ---------- */
+.stage {
+  position: relative;
+  height: calc(100vh - var(--bar-h));
+  height: calc(100dvh - var(--bar-h));
+  max-width: 1560px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 20px 32px 14px;
+}
+.connection-bar + .stage-main .stage {
+  height: calc(100dvh - var(--bar-h) - 37px);
+}
+.stage-main:focus {
+  outline: none;
+}
+.stage-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+}
+.stage-who {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.stage-who .stamp {
+  margin-bottom: 8px;
+}
+.stamp.is-replay b {
+  border-style: dashed;
+}
+.stamp.is-final-soft b {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.stage-request {
+  margin: 0 0 4px;
+  font-size: 19px;
+  max-width: 72ch;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.stage-meta {
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.stage-title {
+  display: block;
+  margin: 2px 0 2px;
+  font: 600 17px/1.3 var(--serif);
+  color: var(--ink);
+  animation: fade-up 0.24s var(--ease) both;
+}
+.stage-time {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.stage-time .clock-t {
+  font-size: 30px;
+}
+.stage-time .ctrs {
+  margin: 0;
+  width: 470px;
+}
+.stage-time .ctr {
+  padding: 8px 12px 9px;
+}
+.stage-time .ctr dd {
+  font-size: 20px;
+}
+.stage-now {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  min-height: 30px;
+}
+.stage-words {
+  font: 650 21px/1.3 var(--sans);
+  letter-spacing: -0.01em;
+}
+.stage-quiet,
+.stage-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: var(--t-13);
+  color: var(--ink-2);
+}
+.stage-quiet .icon,
+.stage-notice .icon {
+  width: 13px;
+  height: 13px;
+}
+.stage-notice.is-switch {
+  padding: 3px 10px;
+  border-radius: 7px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--page-line);
+}
+.stage-sheet {
+  position: relative;
+  min-height: 0;
+  display: flex;
+  gap: 26px;
+  padding: 18px 28px 20px;
+  background: var(--paper);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sheet);
+  overflow: hidden;
+}
+
+/* the map: columns laid out by the page, traces drawn over the gutters */
+.stage-map {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+.stage-map.is-loading {
+  border-radius: 8px;
+  background: var(--page-soft);
+  animation: waiting 1.4s ease-in-out infinite alternate;
+}
+.sc {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.sg {
+  flex: 0 0 56px;
+}
+.sc-h {
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  white-space: nowrap;
+  font: 650 13px/1.25 var(--sans);
+  color: var(--ink-3);
+}
+.sc-h span {
+  font-weight: 450;
+  font-size: var(--t-12);
+  font-variant-numeric: tabular-nums;
+}
+.sc.is-focus .sc-h,
+.sc.is-side .sc-h {
+  color: var(--ink);
+}
+/* a narrow column's name sits centred over it and may reach into the gutters, never into the next name */
+.sc:not(.is-focus) .sc-h {
+  align-items: center;
+  text-align: center;
+  margin: 0 -30px;
+}
+/* the draft's name keeps inside the sheet */
+.sc-draft:not(.is-focus) .sc-h {
+  margin-right: -8px;
+}
+.sc.is-focus .sc-h b {
+  font-size: 15px;
+}
+.sc.is-done .sc-h b {
+  color: var(--ink-2);
+}
+.sc-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+.sc.is-waiting .sc-ghost,
+.sc.is-waiting .dcell {
+  border-color: var(--page-line);
+}
+.sc-ghost {
+  display: block;
+  height: 54px;
+  border: 1.5px dashed var(--page-line);
+  border-radius: 10px;
+}
+.sc-ghost.is-tall {
+  height: 180px;
+}
+.sc-say {
+  font: 400 14px/1.5 var(--serif);
+  color: var(--ink-2);
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  animation: fade-up 0.24s var(--ease) both;
+}
+/* widths: the stage in focus takes the room */
+.sc.is-waiting {
+  width: 52px;
+}
+.sc-search:not(.is-waiting) {
+  width: 64px;
+}
+.sc-search.is-focus {
+  width: 420px;
+}
+.sc-plan.is-focus {
+  width: 300px;
+}
+/* searching in focus: each search the code ran, as it ran */
+.queries {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+.queries li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  animation: now-in 0.24s var(--ease) both;
+}
+.q-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 400 15px/1.45 var(--serif);
+  color: var(--ink-2);
+}
+.q-n {
+  flex: none;
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+.sc-plan:not(.is-waiting):not(.is-focus) {
+  width: 44px;
+}
+.sc-read:not(.is-waiting):not(.is-focus) {
+  width: 108px;
+}
+.sc-read.is-focus {
+  flex: 1 1 520px;
+  max-width: 760px;
+}
+.sc-write:not(.is-waiting):not(.is-focus) {
+  width: 52px;
+}
+.sc-write.is-focus {
+  flex: 1 1 300px;
+  max-width: 380px;
+}
+.sc-check:not(.is-waiting):not(.is-focus) {
+  width: 52px;
+}
+.sc-check.is-focus {
+  width: 220px;
+}
+.sc-draft.is-waiting {
+  width: 40px;
+}
+.sc-draft.is-focus {
+  flex: 1 1 300px;
+  max-width: 420px;
+}
+
+/* a single mark, with a rule through it that traces meet */
+.spine {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 28px;
+}
+.spine::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: #c3cad4;
+}
+.spine.is-out::before {
+  left: 50%;
+}
+.spine > * {
+  position: relative;
+}
+
+/* marks: an outline waiting, a breathing ring working, solid ink done */
+.sm {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  box-sizing: border-box;
+  border: 1.5px solid var(--ink-4);
+  background: var(--paper);
+  border-radius: 50%;
+  animation: sm-pop 0.22s var(--ease) both;
+  transition: background-color 0.24s, border-color 0.24s;
+}
+.sm-dot.sm-s {
+  width: 9px;
+  height: 9px;
+}
+.sm-dot.sm-m {
+  width: 14px;
+  height: 14px;
+}
+.sm-dot.sm-l {
+  width: 26px;
+  height: 26px;
+  border-width: 2px;
+}
+.sm-square {
+  border-radius: 3px;
+}
+.sm-square.sm-s {
+  width: 10px;
+  height: 10px;
+}
+.sm-square.sm-m {
+  width: 15px;
+  height: 15px;
+}
+.sm-square.sm-l {
+  width: 24px;
+  height: 24px;
+  border-width: 2px;
+}
+.sm.is-working,
+.sm.is-checking {
+  border-color: var(--ink);
+}
+.sm.is-checking {
+  border-style: dashed;
+}
+.sm.is-done {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.sm.is-failed {
+  border-color: var(--ink-3);
+  border-style: dashed;
+}
+.sm.is-working::after,
+.sm.is-checking::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 1px solid var(--ink);
+  animation: rm-breathe 1.6s ease-in-out infinite;
+}
+@keyframes sm-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+/* a quote found word for word: the researcher's mark flashes yellow, once */
+.sm-flash {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: var(--found);
+  box-shadow: 0 0 0 1.5px var(--ink), 0 0 0 4px rgba(21, 33, 59, 0.16);
+  opacity: 0;
+  animation: sm-flash 0.8s ease-out both;
+}
+@keyframes sm-flash {
+  20%,
+  55% {
+    opacity: 1;
+  }
+}
+.bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+  background: var(--paper);
+}
+.bars i {
+  width: 3px;
+  height: 22px;
+  border-radius: 2px;
+  background: var(--ink-3);
+  transform-origin: bottom;
+  animation: bar-in 0.22s var(--ease) both;
+}
+.bars i.is-done {
+  background: var(--ink);
+}
+.sc-search.is-focus .bars i {
+  height: 34px;
+  width: 4px;
+}
+.sc-search:not(.is-focus) .bars {
+  flex-wrap: wrap;
+  width: 44px;
+  justify-content: center;
+}
+.sc-search:not(.is-focus) .bars i {
+  height: 14px;
+  width: 2px;
+}
+@keyframes bar-in {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+/* reading in focus: each topic, what it reads now, each quote found as its own words */
+.topics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.topic {
+  display: grid;
+  /* as wide as the topic with the most researchers, so every name starts at the same place */
+  grid-template-columns: calc(var(--most, 1) * 20px - 6px) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+.topic-marks {
+  display: inline-flex;
+  gap: 6px;
+  padding: 4px 0;
+}
+.topic-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.topic-name {
+  font: 600 15px/1.3 var(--sans);
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.topic.is-done .topic-name {
+  color: var(--ink-2);
+}
+.topic-count {
+  margin-left: 10px;
+  font-weight: 450;
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+/* what a researcher is doing: one line, a quote it found lit in its own words with the citation kept in view */
+.now {
+  display: block;
+  min-width: 0;
+  font: 400 clamp(14.5px, 1.75vh, 16px) / 1.45 var(--serif);
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  animation: now-in 0.24s var(--ease) both;
+}
+@keyframes now-in {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+}
+.now.is-waiting,
+.is-done > .now,
+.topic.is-done .now {
+  color: var(--ink-3);
+}
+.now.is-found {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.now.is-found mark.lit {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 1px 3px;
+  color: var(--ink);
+}
+.now-cite {
+  flex: none;
+  font: 600 12px/1.3 var(--sans);
+  color: var(--ink-2);
+}
+
+/* reading, one researcher a line, grouped by topic; the lead's traces meet each mark */
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2.1vh, 22px);
+}
+/* a topic's name, then its counts; when the column is narrow (a run stopped while reading, its card beside it)
+   the counts go under the name rather than over the next column */
+.group-h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+  margin: 0 0 3px 40px;
+  white-space: nowrap;
+}
+.group-name,
+.group-count {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.group-name {
+  font: 650 14.5px/1.3 var(--sans);
+  color: var(--ink);
+}
+.group.is-done .group-name {
+  color: var(--ink-2);
+}
+.group-count {
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+.rs {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.r {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-height: var(--row-h);
+}
+.stage {
+  /* rows grow a little on taller screens, so the stage in focus fills its sheet */
+  --row-h: clamp(28px, 3.7vh, 36px);
+}
+.r-mark {
+  display: grid;
+  place-items: center;
+  height: 26px;
+}
+.r.is-waiting .r-mark .sm {
+  opacity: 0.55;
+}
+.r-count {
+  font-size: var(--t-12);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+/* many topics: one line each, the name and what it does now side by side */
+.topics.is-lines {
+  gap: 3px;
+}
+.topics.is-lines .topic {
+  grid-template-columns: calc(var(--most, 1) * 16px - 5px) minmax(0, 1fr);
+  gap: 12px;
+  min-height: 26px;
+}
+.topics.is-lines .topic-marks {
+  gap: 5px;
+}
+.topics.is-lines .topic-marks {
+  padding: 0;
+}
+.topics.is-lines .topic-marks .sm-m {
+  width: 11px;
+  height: 11px;
+}
+.topics.is-lines .topic-text {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 12px;
+}
+.topics.is-lines .topic-name {
+  flex: 0 1 auto;
+  max-width: 46%;
+  font-size: 13.5px;
+}
+.topics.is-lines .topic-count {
+  display: none;
+}
+.topics.is-lines .now {
+  flex: 1 1 0;
+  font-size: 14px;
+}
+.topics-small {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+.topics-small li {
+  display: inline-flex;
+  gap: 4px;
+  padding: 2px 4px;
+  background: var(--paper);
+}
+
+/* writing in focus: six writers and their sections */
+.writers {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 2.2vh, 22px);
+}
+.writer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+}
+.writer-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.writer-name {
+  font: 600 14.5px/1.3 var(--sans);
+  color: var(--ink);
+}
+.writer-titles {
+  font-size: var(--t-12);
+  color: var(--ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.writer-state {
+  margin-right: 12px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.writer.is-done .writer-name,
+.writer.is-done .writer-state {
+  color: var(--ink-3);
+}
+.writers-small {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.writers-small li {
+  display: inline-flex;
+  padding: 2px;
+  background: var(--paper);
+}
+
+/* the draft: 12 cells that lock as their sections pass the check */
+.dcells {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.dcells.is-rows {
+  align-items: stretch;
+  gap: 3px;
+}
+.dcrow {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: clamp(24px, 3.4vh, 33px);
+}
+.dcells:not(.is-rows) .dcrow {
+  display: block;
+  min-height: 0;
+}
+.dcell {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 20px;
+  border-radius: 4px;
+  border: 1px dashed var(--ink-4);
+  background: var(--paper);
+  font: 600 11px/1 var(--sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+  transition: background-color 0.24s 0.36s, border-color 0.24s 0.36s, color 0.24s 0.36s;
+}
+.dcells:not(.is-rows) .dcell {
+  width: 26px;
+  height: 15px;
+  font-size: 9.5px;
+}
+.dcrow.is-ready .dcell {
+  border-style: solid;
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+  animation: rm-lock 0.24s var(--ease) 0.36s both;
+}
+.dc-text {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+  white-space: nowrap;
+}
+.dc-title {
+  flex: none;
+  font: 600 13px/1.3 var(--sans);
+  color: var(--ink-3);
+}
+.dcrow.is-ready .dc-title {
+  color: var(--ink);
+}
+.dc-first {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font: 400 13px/1.3 var(--serif);
+  color: var(--ink-2);
+  animation: fade-up 0.3s var(--ease) 0.4s both;
+}
+.stage-traces {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.st-trace {
+  fill: none;
+  stroke: #c3cad4;
+  stroke-width: 1.25;
+  stroke-dasharray: 1;
+  animation: rm-draw 0.32s var(--ease) both;
+}
+.st-spark {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.75;
+  stroke-linecap: round;
+  stroke-dasharray: 5 200;
+  animation: rm-spark 0.5s cubic-bezier(0.4, 0, 0.6, 1) both;
+}
+.stage-stop {
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: var(--ink-3);
+}
+
+/* the card beside the settled map: open the report, or what went wrong */
+.stage-card {
+  flex: 0 0 360px;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 0 4px 26px;
+  border-left: 1px solid var(--page-line);
+  animation: fade-up 0.26s var(--ease) 0.1s both;
+}
+.card-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 650 13px/1.3 var(--sans);
+  color: var(--ink-2);
+}
+.card-kicker .icon {
+  width: 14px;
+  height: 14px;
+}
+.card-h {
+  font: 600 20px/1.3 var(--serif);
+  color: var(--ink);
+  text-wrap: balance;
+}
+.card-text {
+  font-size: var(--t-14);
+  color: var(--ink-2);
+}
+.card-made {
+  font-size: var(--t-13);
+  color: var(--ink-2);
+}
+.card-numbers {
+  display: grid;
+  gap: 7px;
+  font-size: var(--t-14);
+  color: var(--ink-2);
+}
+.card-numbers li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card-numbers b {
+  color: var(--ink);
+}
+.card-flag {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  color: var(--ink-2);
+}
+.card-flag .icon {
+  width: 13px;
+  height: 13px;
+}
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+.btn-big {
+  height: 44px;
+  padding: 0 20px;
+  font-size: var(--t-15);
+}
+.card-note {
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+.card-facts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.card-facts dt {
+  font-size: var(--t-12);
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.card-facts dd {
+  margin: 0;
+  font-size: var(--t-14);
+}
+
+/* the line under the sheet: what just happened, the full list, the document so far */
+.stage-foot {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 34px;
+}
+.stage-last {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+  font-size: 13.5px;
+}
+.stage-last-k {
+  flex: none;
+  font-weight: 650;
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+.stage-last-x {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink-2);
+}
+.stage-foot > .link-btn {
+  flex: none;
+  font-size: var(--t-13);
+}
+.stage-read {
+  flex: none;
+  margin-left: auto;
+}
+.stage-read .icon {
+  width: 13px;
+  height: 13px;
+}
+.stage-foot .replay {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 22px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.stage-foot .replay-row {
+  flex: 1 1 520px;
+}
+.stage-foot .replay-h {
+  order: 2;
+  margin: 0;
+}
+/* the stamp above already says whose replay this is */
+.stage-foot .replay-h b {
+  display: none;
+}
+.stage-foot .replay-note {
+  order: 3;
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--t-12);
+  color: var(--ink-3);
+}
+.stage-feed {
+  position: absolute;
+  z-index: 20;
+  right: 32px;
+  bottom: 60px;
+  top: 150px;
+  width: 420px;
+  overflow: auto;
+  padding: 12px 18px 16px;
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-pop);
+  animation: fade-up 0.2s var(--ease) both;
+}
+.stage-feed-h {
+  position: sticky;
+  top: -12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -12px -18px 4px;
+  padding: 10px 18px 6px;
+  background: var(--paper);
+  font: 650 13px/1.3 var(--sans);
+  color: var(--ink-2);
+}
+
+/* the report opening: the twelve cells become the outline */
+::view-transition-group(*) {
+  animation-duration: 0.34s;
+  animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+/* the screen it leaves goes quickly; the one it opens comes in just behind, so the two never read as one */
+::view-transition-old(root) {
+  animation-duration: 0.16s;
+}
+::view-transition-new(root) {
+  animation-duration: 0.26s;
+  animation-delay: 0.06s;
+}
+
+@container shell (max-width: 1324px) {
+  .stage {
+    padding: 16px 22px 12px;
+  }
+  .sg {
+    flex-basis: 40px;
+  }
+  .sc-read.is-focus {
+    flex-basis: 460px;
+  }
+  .sc-write.is-focus {
+    flex-basis: 270px;
+  }
+  .sc-check.is-focus {
+    width: 190px;
+  }
+  .sc-draft.is-focus {
+    flex-basis: 280px;
+  }
+  .stage-card {
+    flex-basis: 320px;
+  }
+  .stage-time .ctrs {
+    width: 430px;
+  }
+  .stage-sheet {
+    padding: 16px 22px 18px;
+  }
+}
+@media (max-height: 800px) {
+  .stage {
+    gap: 9px;
+    padding-top: 14px;
+  }
+  .stage-request {
+    font-size: 17px;
+    -webkit-line-clamp: 1;
+  }
+  .stage-who .stamp {
+    margin-bottom: 4px;
+  }
+  .stage-time .clock-t {
+    font-size: 24px;
+  }
+  .stage-time .ctr {
+    padding: 6px 10px 7px;
+  }
+  .stage-time .ctr dd {
+    font-size: 17px;
+  }
+  .stage-words {
+    font-size: 19px;
+  }
+  .stage-sheet {
+    padding: 12px 22px 14px;
+  }
+  .sc-h {
+    height: 34px;
+  }
+  .dcrow {
+    min-height: 22px;
+  }
+  .dcell {
+    height: 18px;
+  }
+  .topics {
+    gap: 9px;
+  }
+  .writers {
+    gap: 8px;
+  }
+}
+@container shell (max-width: 1044px) {
+  .stage-sheet {
+    overflow-x: auto;
+  }
+  .stage-map {
+    min-width: 980px;
+  }
+  .stage-sheet.has-card {
+    flex-direction: column;
+  }
+}
+
+/* reading what is written so far: the way back to the map, and to the report once it is ready */
+.reading-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: -4px 0 14px;
+}
+.reading-bar .btn-quiet {
+  margin-left: -10px;
+}
